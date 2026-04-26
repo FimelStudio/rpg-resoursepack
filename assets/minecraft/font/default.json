@@ -1,0 +1,31 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/black.png",
+            "height": 1024,
+            "ascent": 512,
+            "chars": [
+                "\uE010"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/he.png",
+            "height": 64,
+            "ascent": 32,
+            "chars": [
+                "\uF001"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/be.png",
+            "height": 64,
+            "ascent": 32,
+            "chars": [
+                "\uF002"
+            ]
+        }
+    ]
+}
