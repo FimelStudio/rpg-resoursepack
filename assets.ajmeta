@@ -1,0 +1,44 @@
+{
+	"formatVersion": "1.0.0",
+	"rigs": {
+		"masha": {
+			"coreFiles": ["assets/minecraft/atlases/blocks.json", "pack.mcmeta"],
+			"versionedFiles": [
+				"assets/animated_java/items/blueprint/masha/body.json",
+				"assets/animated_java/items/blueprint/masha/bone10.json",
+				"assets/animated_java/items/blueprint/masha/bone11.json",
+				"assets/animated_java/items/blueprint/masha/bone2.json",
+				"assets/animated_java/items/blueprint/masha/bone3.json",
+				"assets/animated_java/items/blueprint/masha/bone5.json",
+				"assets/animated_java/items/blueprint/masha/bone6.json",
+				"assets/animated_java/items/blueprint/masha/bone7.json",
+				"assets/animated_java/items/blueprint/masha/bone8.json",
+				"assets/animated_java/items/blueprint/masha/bone9.json",
+				"assets/animated_java/items/blueprint/masha/head.json",
+				"assets/animated_java/items/blueprint/masha/headwear.json",
+				"assets/animated_java/items/blueprint/masha/left_arm.json",
+				"assets/animated_java/items/blueprint/masha/left_leg.json",
+				"assets/animated_java/items/blueprint/masha/maozi.json",
+				"assets/animated_java/items/blueprint/masha/right_arm.json",
+				"assets/animated_java/items/blueprint/masha/right_leg.json",
+				"assets/animated_java/models/blueprint/masha/body.json",
+				"assets/animated_java/models/blueprint/masha/bone10.json",
+				"assets/animated_java/models/blueprint/masha/bone11.json",
+				"assets/animated_java/models/blueprint/masha/bone2.json",
+				"assets/animated_java/models/blueprint/masha/bone3.json",
+				"assets/animated_java/models/blueprint/masha/bone5.json",
+				"assets/animated_java/models/blueprint/masha/bone6.json",
+				"assets/animated_java/models/blueprint/masha/bone7.json",
+				"assets/animated_java/models/blueprint/masha/bone8.json",
+				"assets/animated_java/models/blueprint/masha/bone9.json",
+				"assets/animated_java/models/blueprint/masha/head.json",
+				"assets/animated_java/models/blueprint/masha/headwear.json",
+				"assets/animated_java/models/blueprint/masha/left_arm.json",
+				"assets/animated_java/models/blueprint/masha/left_leg.json",
+				"assets/animated_java/models/blueprint/masha/maozi.json",
+				"assets/animated_java/models/blueprint/masha/right_arm.json",
+				"assets/animated_java/models/blueprint/masha/right_leg.json"
+			]
+		}
+	}
+}
