@@ -1,0 +1,464 @@
+{
+  "00_akumatono_sento": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:00_akumatono_sento",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "00_aldy": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:00_aldy",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "00_battle_sabaku": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:00_battle_sabaku",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "00_crystal_battle": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:00_crystal_battle",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "01_fantasy14": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:01_fantasy14",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "01_orchestra19": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:01_orchestra19",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_altar_of_darkness": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_altar_of_darkness",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_battle_to_the_max": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_battle_to_the_max",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_childhood_memories": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_childhood_memories",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_church": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_church",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_creeping_darkness": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_creeping_darkness",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_passage_of_eternal_times": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_passage_of_eternal_times",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_sorrow": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_sorrow",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_suspense": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_suspense",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "03_the_final_battle": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:03_the_final_battle",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "battle1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:battle1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "battle3": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:battle3",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "battle5": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:battle5",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "ct_gustaf": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:ct_gustaf",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "defeat1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:defeat1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "dungeon1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:dungeon1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "dungeon5": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:dungeon5",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "dungeon6": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:dungeon6",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "field2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:field2",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "gameover1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:gameover1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "night": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:night",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "river": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:river",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "scene1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:scene1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "scene4": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:scene4",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "scene5": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:scene5",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "scene6": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:scene6",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "scene7": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:scene7",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "scene8": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:scene8",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "ship1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:ship1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "ship2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:ship2",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "ship3": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:ship3",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "theme1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:theme1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "theme2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:theme2",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "theme5": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:theme5",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "town1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:town1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "town4": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:town4",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  },
+  "victory1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "rpg:victory1",
+        "pitch": 1,
+        "volume": 1,
+        "stream": true
+      }
+    ]
+  }
+}
