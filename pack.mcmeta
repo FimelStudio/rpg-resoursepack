@@ -1,7 +1,7 @@
 {
 	"pack": {
 		"description": "§b剧透太多的RPG",
-		"min_format": 75,
-		"max_format": 75 
+		"min_format": 69,
+		"max_format": 9999999
 	}
 }
