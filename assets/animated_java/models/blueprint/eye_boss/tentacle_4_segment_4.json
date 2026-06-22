@@ -1,0 +1,43 @@
+{
+	"textures": {
+		"0": "animated_java:blueprint/eye_boss/cthulhu_eye_boss_red_tentacle_density_uv",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [25.5, 10.5, 6],
+			"to": [30.5, 13.5, 10],
+			"faces": {
+				"north": {
+					"uv": [8.46875, 2.59375, 8.625, 2.6875],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [8.28125, 2.53125, 8.40625, 2.625],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [8.125, 2.28125, 8.28125, 2.375],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [8.53125, 2.46875, 8.65625, 2.5625],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [14.15625, 2.1875, 14.3125, 2.3125],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [14.53125, 2.25, 14.6875, 2.375],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}
