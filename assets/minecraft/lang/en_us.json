@@ -1,0 +1,14 @@
+{
+    "menu.options": "§eOptions...",
+    "options.sounds":"§eMusic & Sounds...",
+    "soundCategory.music":"§eMusic[OFF]",
+    "soundCategory.record": "§eCharacter Dialog[maybe 20]",
+    "soundCategory.ui": "§eGame Music[maybe 40]",
+    "narrator.button.language": "§eLanguage",
+    "options.font": "§eFont Settings...",
+    "options.forceUnicodeFont": "§eForce Unicode Font[OFF]",
+    "options.video": "§eVideo Settings...",
+    "options.guiScale": "§eGUI Scale[3x]",
+    "options.fov":"§eFOV[70-90]",
+    "character.king":"King Mastermind"
+}

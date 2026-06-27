@@ -1,0 +1,14 @@
+{
+    "menu.options": "§e选项",
+    "options.sounds": "§e音乐与声音...",
+    "soundCategory.music": "§e音乐[关闭]",
+    "soundCategory.record": "§e角色对话[建议20]",
+    "soundCategory.ui": "§e游戏音乐[建议40]",
+    "narrator.button.language": "§e语言",
+    "options.font": "§e字体设置...",
+    "options.forceUnicodeFont": "§e强制使用 Unicode 字体[关闭]",
+    "options.video": "§e视频设置...",
+    "options.guiScale": "§e界面缩放[3倍]",
+    "options.fov": "§e视场角[70-90]",
+    "character.king": "国王慕后黑首"
+}
