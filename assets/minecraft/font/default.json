@@ -4,10 +4,19 @@
       "type": "bitmap",
       "file": "font/fimel_logo.png",
       "chars": [
-          "\uE002"
-       ],
+        "\ue002"
+      ],
       "height": 48,
       "ascent": 12
+    },
+    {
+      "type": "bitmap",
+      "file": "font/rpg_title_text.png",
+      "chars": [
+        "\ue001"
+      ],
+      "height": 60,
+      "ascent": 10
     },
     {
       "type": "bitmap",
