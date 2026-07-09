@@ -1,6 +1,26 @@
 {
 	"formatVersion": "1.0.0",
 	"rigs": {
+		"aj:mimic": {
+			"coreFiles": ["assets/minecraft/atlases/blocks.json", "pack.mcmeta"],
+			"versionedFiles": [
+				"assets/aj/items/blueprint/mimic/base.json",
+				"assets/aj/items/blueprint/mimic/left_leg.json",
+				"assets/aj/items/blueprint/mimic/lid.json",
+				"assets/aj/items/blueprint/mimic/lidlock.json",
+				"assets/aj/items/blueprint/mimic/normalknob.json",
+				"assets/aj/items/blueprint/mimic/right_leg.json",
+				"assets/aj/items/blueprint/mimic/tongue.json",
+				"assets/aj/models/blueprint/mimic/base.json",
+				"assets/aj/models/blueprint/mimic/left_leg.json",
+				"assets/aj/models/blueprint/mimic/lid.json",
+				"assets/aj/models/blueprint/mimic/lidlock.json",
+				"assets/aj/models/blueprint/mimic/normalknob.json",
+				"assets/aj/models/blueprint/mimic/right_leg.json",
+				"assets/aj/models/blueprint/mimic/tongue.json",
+				"assets/aj/textures/blueprint/mimic/evil_mimic.png"
+			]
+		},
 		"eye_boss": {
 			"coreFiles": ["assets/minecraft/atlases/blocks.json", "pack.mcmeta"],
 			"versionedFiles": [
