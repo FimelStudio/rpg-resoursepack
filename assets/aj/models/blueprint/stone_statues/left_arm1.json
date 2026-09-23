@@ -1,0 +1,49 @@
+{
+	"textures": {
+		"0": "aj:blueprint/stone_statues/stone_statues",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [5, -7, 5],
+			"to": [9.5, 11, 11],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [15.5, -25, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [5.9375, 7.375, 6.125, 8.125],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [5.125, 5.75, 5.375, 6.5],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [0.5, 7.4375, 0.6875, 8.1875],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [2.625, 5.8125, 2.875, 6.5625],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [3.875, 5.5625, 4.0625, 5.8125],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [5.8125, 0.8125, 6, 1.0625],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}
