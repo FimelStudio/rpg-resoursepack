@@ -1,0 +1,201 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": "AJ_INTERNAL_EMPTY",
+				"model": {
+					"type": "minecraft:empty"
+				}
+			},
+			{
+				"when": "brave",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/brave/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "monk",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/monk/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "friend",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/friend/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "queen",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/queen/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "warrior",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/warrior/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "boss",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/boss/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "notwolf",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/notwolf/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "justvillager",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/justvillager/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "seer",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/seer/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "alsowolf",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/alsowolf/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "trader1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/trader1/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "coward",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/coward/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "knowall",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/knowall/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "kid",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/kid/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "trouble",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/trouble/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "crazy",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/crazy/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "miku",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/miku/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "adventurer",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/adventurer/head",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "aj:blueprint/character_tachie/head",
+			"tints": [
+				{"type": "minecraft:dye", "default": [1, 1, 1]}
+			]
+		}
+	}
+}

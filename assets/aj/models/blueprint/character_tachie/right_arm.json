@@ -1,0 +1,85 @@
+{
+	"textures": {
+		"1": "aj:blueprint/character_tachie/character_illustration_brave",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7.972, 7.72, 7.944],
+			"to": [8.056, 8.056, 8.056],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [7.86, 7.384, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [11, 5, 11.75, 8],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [10, 5, 11, 8],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [12.75, 5, 13.5, 8],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [11.75, 5, 12.75, 8],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [11.75, 5, 11, 4],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [12.5, 4, 11.75, 5],
+					"texture": "#1"
+				}
+			}
+		},
+		{
+			"from": [7.965, 7.713, 7.937],
+			"to": [8.063, 8.063, 8.063],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [7.86, 7.384, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [11, 9, 11.75, 12],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [10, 9, 11, 12],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [12.75, 9, 13.5, 12],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [11.75, 9, 12.75, 12],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [11.75, 9, 11, 8],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [12.5, 8, 11.75, 9],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

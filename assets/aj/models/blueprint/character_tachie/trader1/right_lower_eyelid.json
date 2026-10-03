@@ -1,0 +1,6 @@
+{
+	"parent": "aj:blueprint/character_tachie/right_lower_eyelid",
+	"textures": {
+		"1": "aj:blueprint/character_tachie/character_illustration_trader1"
+	}
+}

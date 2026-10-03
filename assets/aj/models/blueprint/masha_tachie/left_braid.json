@@ -1,0 +1,49 @@
+{
+	"textures": {
+		"0": "aj:blueprint/masha_tachie/masha_dialogue_crying_loop_skin",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7.944, 7.692, 7.944],
+			"to": [8.028, 8.028, 7.972],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [8.056, 7.328, 7.86]
+			},
+			"faces": {
+				"north": {
+					"uv": [8.125, 5, 8.5, 6.5],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [8, 5, 8.125, 6.5],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [8.625, 5, 9, 6.5],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [8.5, 5, 8.625, 6.5],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [8.5, 5, 8.125, 4.875],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [8.875, 4.875, 8.5, 5],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

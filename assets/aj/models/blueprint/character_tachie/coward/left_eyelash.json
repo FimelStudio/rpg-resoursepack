@@ -1,0 +1,6 @@
+{
+	"parent": "aj:blueprint/character_tachie/left_eyelash",
+	"textures": {
+		"1": "aj:blueprint/character_tachie/character_illustration_coward"
+	}
+}

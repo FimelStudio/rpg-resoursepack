@@ -1,0 +1,201 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": "AJ_INTERNAL_EMPTY",
+				"model": {
+					"type": "minecraft:empty"
+				}
+			},
+			{
+				"when": "brave",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/brave/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "monk",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/monk/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "friend",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/friend/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "queen",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/queen/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "warrior",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/warrior/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "boss",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/boss/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "notwolf",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/notwolf/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "justvillager",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/justvillager/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "seer",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/seer/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "alsowolf",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/alsowolf/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "trader1",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/trader1/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "coward",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/coward/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "knowall",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/knowall/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "kid",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/kid/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "trouble",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/trouble/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "crazy",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/crazy/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "miku",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/miku/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "adventurer",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/adventurer/right_upper_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "aj:blueprint/character_tachie/right_upper_eyelid",
+			"tints": [
+				{"type": "minecraft:dye", "default": [1, 1, 1]}
+			]
+		}
+	}
+}

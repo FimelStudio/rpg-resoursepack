@@ -1,0 +1,49 @@
+{
+	"textures": {
+		"0": "aj:blueprint/iq3_tachie/iq3_dialogue_eyes_skin",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7.972, 7.636, 7.972],
+			"to": [8.252, 8.056, 8],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [8.112, 7.384, 7.888]
+			},
+			"faces": {
+				"north": {
+					"uv": [13.375, 0.125, 14.625, 2],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [13.25, 0.125, 13.375, 2],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [14.75, 0.125, 16, 2],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [14.625, 0.125, 14.75, 2],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [14.625, 0.125, 13.375, 0],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [15.875, 0, 14.625, 0.125],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}
