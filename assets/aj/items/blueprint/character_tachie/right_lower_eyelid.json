@@ -218,6 +218,36 @@
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]
 				}
+			},
+			{
+				"when": "swordman_wedding",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/swordman_wedding/right_lower_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "witch_wedding",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/witch_wedding/right_lower_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "brave_wedding",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/character_tachie/brave_wedding/right_lower_eyelid",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
 			}
 		],
 		"fallback": {

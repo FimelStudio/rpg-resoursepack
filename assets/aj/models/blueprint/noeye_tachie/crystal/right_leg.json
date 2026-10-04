@@ -1,0 +1,6 @@
+{
+	"parent": "aj:blueprint/noeye_tachie/right_leg",
+	"textures": {
+		"0": "aj:blueprint/noeye_tachie/noeye_crystal"
+	}
+}
