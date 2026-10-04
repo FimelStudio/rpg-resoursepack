@@ -687,6 +687,12 @@
 				"assets/aj/models/blueprint/noeye_tachie/trader2/left_leg.json",
 				"assets/aj/models/blueprint/noeye_tachie/trader2/right_arm.json",
 				"assets/aj/models/blueprint/noeye_tachie/trader2/right_leg.json",
+				"assets/aj/models/blueprint/noeye_tachie/villagerhead/body.json",
+				"assets/aj/models/blueprint/noeye_tachie/villagerhead/head.json",
+				"assets/aj/models/blueprint/noeye_tachie/villagerhead/left_arm.json",
+				"assets/aj/models/blueprint/noeye_tachie/villagerhead/left_leg.json",
+				"assets/aj/models/blueprint/noeye_tachie/villagerhead/right_arm.json",
+				"assets/aj/models/blueprint/noeye_tachie/villagerhead/right_leg.json",
 				"assets/aj/models/blueprint/noeye_tachie/ylong/body.json",
 				"assets/aj/models/blueprint/noeye_tachie/ylong/head.json",
 				"assets/aj/models/blueprint/noeye_tachie/ylong/left_arm.json",
@@ -698,6 +704,7 @@
 				"assets/aj/textures/blueprint/noeye_tachie/noeye_crystal.png",
 				"assets/aj/textures/blueprint/noeye_tachie/noeye_trader1.png",
 				"assets/aj/textures/blueprint/noeye_tachie/noeye_trader2.png",
+				"assets/aj/textures/blueprint/noeye_tachie/noeye_villagerhead.png",
 				"assets/aj/textures/blueprint/noeye_tachie/noeye_ylong.png"
 			]
 		},

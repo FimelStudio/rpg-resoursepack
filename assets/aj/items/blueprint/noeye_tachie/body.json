@@ -68,6 +68,16 @@
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]
 				}
+			},
+			{
+				"when": "villagerhead",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/noeye_tachie/villagerhead/body",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
 			}
 		],
 		"fallback": {
