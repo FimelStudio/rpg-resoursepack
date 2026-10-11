@@ -11,6 +11,33 @@
     },
     {
       "type": "bitmap",
+      "file": "font/x.png",
+      "chars": [
+        "\ue005"
+      ],
+      "height": 8,
+      "ascent": 8
+    },
+    {
+      "type": "bitmap",
+      "file": "font/qq.png",
+      "chars": [
+        "\ue006"
+      ],
+      "height": 8,
+      "ascent": 8
+    },
+    {
+      "type": "bitmap",
+      "file": "font/discord.png",
+      "chars": [
+        "\ue007"
+      ],
+      "height": 8,
+      "ascent": 8
+    },
+    {
+      "type": "bitmap",
       "file": "font/rpg_title_jp.png",
       "chars": [
         "\ue001"

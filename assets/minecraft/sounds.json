@@ -1,4 +1,22 @@
 {
+  "skdbox.option.sound": {
+    "sounds": [
+      {
+        "name": "option",
+        "pitch": 1,
+        "volume": 0.25
+      }
+    ]
+  },
+  "skdbox.next.sound": {
+    "sounds": [
+      {
+        "name": "next",
+        "pitch": 1,
+        "volume": 0.5
+      }
+    ]
+  },
   "skdbox.demo1.1": {
     "sounds": [
       {
