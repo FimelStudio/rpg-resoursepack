@@ -11,9 +11,27 @@
     },
     {
       "type": "bitmap",
-      "file": "font/rpg_title_text.png",
+      "file": "font/rpg_title_jp.png",
       "chars": [
         "\ue001"
+      ],
+      "height": 60,
+      "ascent": 10
+    },
+    {
+      "type": "bitmap",
+      "file": "font/rpg_title_zh.png",
+      "chars": [
+        "\ue003"
+      ],
+      "height": 60,
+      "ascent": 10
+    },
+    {
+      "type": "bitmap",
+      "file": "font/rpg_title_en.png",
+      "chars": [
+        "\ue004"
       ],
       "height": 60,
       "ascent": 10
