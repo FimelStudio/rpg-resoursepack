@@ -46,24 +46,6 @@
       ]
     },
     {
-      "type": "bitmap",
-      "file": "minecraft:font/he.png",
-      "height": 64,
-      "ascent": 32,
-      "chars": [
-        ""
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:font/be.png",
-      "height": 64,
-      "ascent": 32,
-      "chars": [
-        ""
-      ]
-    },
-    {
       "chars": [
         ""
       ],
