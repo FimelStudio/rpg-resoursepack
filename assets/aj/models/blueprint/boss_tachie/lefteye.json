@@ -1,0 +1,46 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"0": "aj:blueprint/boss_tachie/boss_skin",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7.972, 7.986, 7.99978],
+			"to": [8.028, 8.014, 8.0028],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [8, 8, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [2.25, 3.25, 2.75, 3.5],
+					"texture": "#0"
+				}
+			}
+		},
+		{
+			"from": [7.972, 7.986, 7.99955],
+			"to": [8.028, 8.014, 8.0028],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [8, 8, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [2.25, 3, 2.5, 3.25],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

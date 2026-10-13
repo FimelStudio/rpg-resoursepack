@@ -1,0 +1,82 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"0": "aj:blueprint/boss_tachie/boss_skin",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7.972, 7.888, 7.944],
+			"to": [8.084, 8.056, 8.056],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [7.86, 7.384, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [9, 13, 10, 14.5],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [8, 13, 9, 14.5],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [11, 13, 12, 14.5],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [10, 13, 11, 14.5],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [10, 13, 9, 12],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [11, 12, 10, 13],
+					"texture": "#0"
+				}
+			}
+		},
+		{
+			"from": [7.965, 7.888, 7.93672],
+			"to": [8.091, 8.063, 8.06328],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [7.86, 7.384, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [13, 13, 14, 14.5],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [12, 13, 13, 14.5],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [15, 13, 16, 14.5],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [14, 13, 15, 14.5],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [14, 13, 13, 12],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}
