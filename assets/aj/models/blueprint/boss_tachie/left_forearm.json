@@ -1,7 +1,7 @@
 {
 	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
 	"textures": {
-		"0": "aj:blueprint/boss_tachie/boss_skin",
+		"0": "aj:blueprint/boss_tachie/boss_tachie_skin",
 		"particle": "minecraft:item/pufferfish"
 	},
 	"display": {

@@ -1,7 +1,7 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "aj:blueprint/boss_tachie/righteye",
+		"model": "aj:blueprint/boss_tachie/left_eyebrow",
 		"tints": [
 			{"type": "minecraft:dye", "default": [1, 1, 1]}
 		]
