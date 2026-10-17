@@ -1,0 +1,50 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"0": "aj:blueprint/king_boss/kingboss_atlas",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [3.2, -1.1866, 7.1],
+			"to": [12.8, 10.3866, 17.5],
+			"rotation": {
+				"x": 135.72522,
+				"y": 0,
+				"z": 0,
+				"origin": [8, 4.6, 12.3]
+			},
+			"faces": {
+				"north": {
+					"uv": [11, 0, 13, 2],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [11, 0, 13, 2],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [11, 0, 13, 2],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [11, 0, 13, 2],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [11, 0, 13, 2],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [11, 0, 13, 2],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}
