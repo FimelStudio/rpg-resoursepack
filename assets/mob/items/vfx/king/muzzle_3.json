@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mob:vfx/king/muzzle_3"
+  },
+  "hand_animation_on_swap": false
+}

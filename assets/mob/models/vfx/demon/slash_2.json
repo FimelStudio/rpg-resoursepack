@@ -1,0 +1,43 @@
+{
+  "ambientocclusion": false,
+  "gui_light": "front",
+  "textures": {
+    "vfx": "mob:item/vfx/demon/slash_2",
+    "particle": "#vfx"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#vfx"
+        },
+        "south": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#vfx"
+        }
+      }
+    }
+  ]
+}
