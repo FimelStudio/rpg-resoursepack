@@ -1,0 +1,43 @@
+{
+  "ambientocclusion": false,
+  "gui_light": "front",
+  "textures": {
+    "asset": "mob:item/queenboss/vfx/slash_0",
+    "particle": "#asset"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#asset",
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

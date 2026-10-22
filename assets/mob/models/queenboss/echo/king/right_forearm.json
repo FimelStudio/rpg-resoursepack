@@ -1,0 +1,174 @@
+{
+  "credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+  "textures": {
+    "particle": "mob:item/queenboss/summon_king",
+    "solid": "mob:item/queenboss/summon_king"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        8.19111,
+        -12.40898,
+        -3.65791
+      ],
+      "to": [
+        15.07119,
+        11.59102,
+        4.75108
+      ],
+      "rotation": {
+        "x": -121.29495,
+        "y": -42.38439,
+        "z": -24.60103,
+        "origin": [
+          11.63115,
+          -0.40898,
+          0.54658
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        }
+      }
+    },
+    {
+      "from": [
+        11.15337,
+        -11.93972,
+        -4.04013
+      ],
+      "to": [
+        14.21118,
+        9.78397,
+        -0.21787
+      ],
+      "rotation": {
+        "x": -116.9762,
+        "y": -41.96301,
+        "z": -26.46157,
+        "origin": [
+          12.68227,
+          -1.07788,
+          -2.129
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#solid"
+        }
+      }
+    }
+  ]
+}
