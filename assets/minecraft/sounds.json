@@ -197,7 +197,7 @@
       }
     ]
   },
-    "skdbox.castle1.10": {
+  "skdbox.castle1.10": {
     "sounds": [
       {
         "name": "skdbox/castle1/10",
@@ -8837,7 +8837,7 @@
       }
     ]
   },
-   "skdbox.dark1.3": {
+  "skdbox.dark1.3": {
     "sounds": [
       {
         "name": "skdbox/dark1/3",
@@ -13388,6 +13388,14 @@
         "name": "skdbox/darkend3/11",
         "pitch": 1,
         "volume": 1
+      }
+    ]
+  },
+  "entity.player.hurt_on_fire": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": ""
       }
     ]
   }

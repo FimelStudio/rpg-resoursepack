@@ -471,5 +471,683 @@
         "stream": true
       }
     ]
+  },
+  "queenboss.rain.charge": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/warden/heartbeat_1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.55,
+        "volume": 0.2125
+      },
+      {
+        "name": "minecraft:mob/warden/heartbeat_2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.55,
+        "volume": 0.2125
+      },
+      {
+        "name": "minecraft:mob/warden/heartbeat_3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.55,
+        "volume": 0.2125
+      },
+      {
+        "name": "minecraft:mob/warden/heartbeat_4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.55,
+        "volume": 0.2125
+      }
+    ]
+  },
+  "queenboss.rain.release": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/ghast/fireball4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1375
+      }
+    ]
+  },
+  "queenboss.rain.warning": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/warden/heartbeat_1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.0625
+      },
+      {
+        "name": "minecraft:mob/warden/heartbeat_2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.0625
+      },
+      {
+        "name": "minecraft:mob/warden/heartbeat_3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.0625
+      },
+      {
+        "name": "minecraft:mob/warden/heartbeat_4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.0625
+      }
+    ]
+  },
+  "queenboss.rain.impact": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:random/explode1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1125
+      },
+      {
+        "name": "minecraft:random/explode2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1125
+      },
+      {
+        "name": "minecraft:random/explode3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1125
+      },
+      {
+        "name": "minecraft:random/explode4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1125
+      }
+    ]
+  },
+  "queenboss.laser.charge": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/warden/sonic_charge1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8,
+        "volume": 0.1875
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_charge2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8,
+        "volume": 0.1875
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_charge3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8,
+        "volume": 0.1875
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_charge4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8,
+        "volume": 0.1875
+      }
+    ]
+  },
+  "queenboss.laser.fire": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/warden/sonic_boom1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.95,
+        "volume": 0.2125
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_boom2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.95,
+        "volume": 0.2125
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_boom3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.95,
+        "volume": 0.2125
+      },
+      {
+        "name": "minecraft:mob/warden/sonic_boom4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.95,
+        "volume": 0.2125
+      }
+    ]
+  },
+  "queenboss.laser.sustain": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/guardian/attack_loop",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.85,
+        "volume": 0.095
+      }
+    ]
+  },
+  "queenboss.eyes.charge": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/evocation_illager/prepare_attack1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.72,
+        "volume": 0.1375
+      },
+      {
+        "name": "minecraft:mob/evocation_illager/prepare_attack2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.72,
+        "volume": 0.1375
+      }
+    ]
+  },
+  "queenboss.eyes.spit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:entity/shulker/shoot1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:entity/shulker/shoot2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:entity/shulker/shoot3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:entity/shulker/shoot4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      }
+    ]
+  },
+  "queenboss.eyes.pop": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/slime/small1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.1125
+      },
+      {
+        "name": "minecraft:mob/slime/small2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.1125
+      },
+      {
+        "name": "minecraft:mob/slime/small3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.1125
+      },
+      {
+        "name": "minecraft:mob/slime/small4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.1125
+      },
+      {
+        "name": "minecraft:mob/slime/small5",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.1125
+      }
+    ]
+  },
+  "queenboss.whip.warn": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_5",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_6",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      }
+    ]
+  },
+  "queenboss.whip.swing": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/phantom/swoop1",
+        "volume": 0.1225,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/phantom/swoop2",
+        "volume": 0.1225,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/phantom/swoop3",
+        "volume": 0.1225,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8
+      },
+      {
+        "name": "minecraft:mob/phantom/swoop4",
+        "volume": 0.1225,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "queenboss.whip.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/slime/attack1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.2
+      },
+      {
+        "name": "minecraft:mob/slime/attack2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.2
+      }
+    ]
+  },
+  "queenboss.bind.clasp": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/evocation_illager/cast1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:mob/evocation_illager/cast2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      }
+    ]
+  },
+  "queenboss.shadow.portal": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/evocation_illager/prepare_summon",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.175
+      }
+    ]
+  },
+  "queenboss.shadow.arrive": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/endermen/portal",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      },
+      {
+        "name": "minecraft:mob/endermen/portal2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1625
+      }
+    ]
+  },
+  "queenboss.reel.extend": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/phantom/swoop1",
+        "volume": 0.13125,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.62
+      },
+      {
+        "name": "minecraft:mob/phantom/swoop2",
+        "volume": 0.13125,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.62
+      },
+      {
+        "name": "minecraft:mob/phantom/swoop3",
+        "volume": 0.13125,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.62
+      },
+      {
+        "name": "minecraft:mob/phantom/swoop4",
+        "volume": 0.13125,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.62
+      }
+    ]
+  },
+  "queenboss.reel.grab": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/slime/attack1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.6,
+        "volume": 0.1875
+      },
+      {
+        "name": "minecraft:mob/slime/attack2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.6,
+        "volume": 0.1875
+      }
+    ]
+  },
+  "queenboss.reel.pull": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:item/trident/riptide1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65,
+        "volume": 0.1125
+      }
+    ]
+  },
+  "queenboss.reel.whip": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:entity/player/attack/sweep1",
+        "volume": 0.14,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65
+      },
+      {
+        "name": "minecraft:entity/player/attack/sweep2",
+        "volume": 0.14,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65
+      },
+      {
+        "name": "minecraft:entity/player/attack/sweep3",
+        "volume": 0.14,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65
+      },
+      {
+        "name": "minecraft:entity/player/attack/sweep4",
+        "volume": 0.14,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65
+      },
+      {
+        "name": "minecraft:entity/player/attack/sweep5",
+        "volume": 0.14,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65
+      },
+      {
+        "name": "minecraft:entity/player/attack/sweep6",
+        "volume": 0.14,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65
+      },
+      {
+        "name": "minecraft:entity/player/attack/sweep7",
+        "volume": 0.14,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.65
+      }
+    ]
+  },
+  "queenboss.reel.throw": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/breeze/wind_burst1",
+        "pitch": 0.78,
+        "type": "file",
+        "attenuation_distance": 64,
+        "volume": 0.15
+      },
+      {
+        "name": "minecraft:mob/breeze/wind_burst2",
+        "pitch": 0.78,
+        "type": "file",
+        "attenuation_distance": 64,
+        "volume": 0.15
+      },
+      {
+        "name": "minecraft:mob/breeze/wind_burst3",
+        "pitch": 0.78,
+        "type": "file",
+        "attenuation_distance": 64,
+        "volume": 0.15
+      }
+    ]
+  },
+  "queenboss.platform.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block/conduit/activate",
+        "volume": 0.10125,
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.7
+      }
+    ]
+  },
+  "queenboss.platform.charge": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.25,
+        "volume": 0.07
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.25,
+        "volume": 0.07
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.25,
+        "volume": 0.07
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.25,
+        "volume": 0.07
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_5",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.25,
+        "volume": 0.07
+      },
+      {
+        "name": "minecraft:mob/warden/tendril_clicks_6",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.25,
+        "volume": 0.07
+      }
+    ]
+  },
+  "queenboss.platform.fire": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:entity/shulker/shoot1",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.35,
+        "volume": 0.0875
+      },
+      {
+        "name": "minecraft:entity/shulker/shoot2",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.35,
+        "volume": 0.0875
+      },
+      {
+        "name": "minecraft:entity/shulker/shoot3",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.35,
+        "volume": 0.0875
+      },
+      {
+        "name": "minecraft:entity/shulker/shoot4",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 1.35,
+        "volume": 0.0875
+      }
+    ]
+  },
+  "queenboss.platform.dismiss": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/deactivate",
+        "type": "file",
+        "attenuation_distance": 64,
+        "pitch": 0.75,
+        "volume": 0.0875
+      }
+    ]
   }
 }
