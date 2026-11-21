@@ -1,4 +1,8 @@
 {
+  "advancement.otherdp.story.ordinary.title": "Standard Achievements",
+  "advancement.otherdp.story.ordinary.description": "Standard achievements earned along the way.",
+  "advancement.otherdp.side.epic.title": "Epic Achievements",
+  "advancement.otherdp.side.epic.description": "Epic achievements discovered along the way.",
   "advancement.otherdp.story.companion.title": "A New Companion",
   "advancement.otherdp.story.companion.description": "Aidon Haffrends officially joins the hero’s party.",
   "advancement.otherdp.story.dark_one.title": "The First Hurdle",

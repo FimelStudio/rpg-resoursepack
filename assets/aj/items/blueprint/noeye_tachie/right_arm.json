@@ -144,6 +144,40 @@
             }
           ]
         }
+      },
+      {
+        "when": "elowell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/elowell/right_arm",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "traveler",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/traveler/right_arm",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
       }
     ],
     "fallback": {

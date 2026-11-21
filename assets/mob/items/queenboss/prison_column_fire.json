@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mob:queenboss/prison_column_fire"
+  },
+  "hand_animation_on_swap": false
+}

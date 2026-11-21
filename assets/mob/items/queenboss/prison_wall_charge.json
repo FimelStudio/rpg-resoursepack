@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mob:queenboss/prison_wall_charge"
+  },
+  "hand_animation_on_swap": false
+}

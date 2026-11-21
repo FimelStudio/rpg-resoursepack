@@ -1,5 +1,5 @@
 {
-  "menu.game": "\ue004",
+  "menu.game": "",
   "menu.options": "§eOptions...",
   "options.sounds": "§eMusic & Sounds...",
   "soundCategory.music": "§eMusic[OFF]",
@@ -84,5 +84,25 @@
   "skdbox.dialog.message.auto_dialog_on": "Dialogue autoplay enabled.",
   "skdbox.dialog.message.auto_dialog_off": "Dialogue autoplay disabled.",
   "skdbox.dialog.language.option.zh_tw": "繁體中文",
-  "skdbox.dialog.message.language_zh_tw": "Dialogue language set to Traditional Chinese."
+  "skdbox.dialog.message.language_zh_tw": "Dialogue language set to Traditional Chinese.",
+  "otherdp.hidden.count": "Epic Achievements",
+  "advancement.otherdp.hidden.01.title": "High on the Bookshelf",
+  "advancement.otherdp.hidden.01.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.hidden.02.title": "Look Up, Too",
+  "advancement.otherdp.hidden.02.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.hidden.03.title": "Treasure Beneath the Mangrove",
+  "advancement.otherdp.hidden.03.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.hidden.04.title": "The Village Waterway",
+  "advancement.otherdp.hidden.04.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.hidden.05.title": "The Palace Grove",
+  "advancement.otherdp.hidden.05.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.hidden.06.title": "Exploring the Basement",
+  "advancement.otherdp.hidden.06.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.hidden.07.title": "Rooftop Acrobat",
+  "advancement.otherdp.hidden.07.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.hidden.08.title": "The Chamber Behind the Throne",
+  "advancement.otherdp.hidden.08.description": "Find a blue-and-gold medallion hidden along the journey.",
+  "advancement.otherdp.story.mainline.title": "Story Achievements",
+  "advancement.otherdp.story.mainline.description": "The main events of the journey.",
+  "npc.otherdp.traveler": "【Foreigner】Da Congming"
 }

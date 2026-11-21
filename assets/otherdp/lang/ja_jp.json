@@ -1,4 +1,8 @@
 {
+  "advancement.otherdp.story.ordinary.title": "通常の進捗",
+  "advancement.otherdp.story.ordinary.description": "旅の途中で達成した通常の進捗。",
+  "advancement.otherdp.side.epic.title": "特別な進捗",
+  "advancement.otherdp.side.epic.description": "旅の途中で見つけた特別な進捗。",
   "advancement.otherdp.story.companion.title": "新たな旅の仲間",
   "advancement.otherdp.story.companion.description": "ユ・ウジンナシを正式に仲間に迎える。",
   "advancement.otherdp.story.dark_one.title": "最初の難関を越えて",

@@ -1,4 +1,8 @@
 {
+  "advancement.otherdp.story.ordinary.title": "普通成就",
+  "advancement.otherdp.story.ordinary.description": "旅途中達成的普通成就。",
+  "advancement.otherdp.side.epic.title": "史詩成就",
+  "advancement.otherdp.side.epic.description": "旅途中發現的史詩成就。",
   "advancement.otherdp.story.companion.title": "新的同行者",
   "advancement.otherdp.story.companion.description": "梅蓬•友正式加入勇者小隊。",
   "advancement.otherdp.story.dark_one.title": "邁過第一道難關",

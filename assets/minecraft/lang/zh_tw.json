@@ -1,5 +1,5 @@
 {
-  "menu.game": "\ue003",
+  "menu.game": "",
   "menu.options": "§e選項",
   "options.sounds": "§e音樂與聲音...",
   "soundCategory.music": "§e音樂[關閉]",
@@ -84,5 +84,25 @@
   "skdbox.dialog.message.auto_dialog_on": "對話自動播放已開啟。",
   "skdbox.dialog.message.auto_dialog_off": "對話自動播放已關閉。",
   "skdbox.dialog.language.option.zh_tw": "繁體中文",
-  "skdbox.dialog.message.language_zh_tw": "對話語言已切換為繁體中文。"
+  "skdbox.dialog.message.language_zh_tw": "對話語言已切換為繁體中文。",
+  "otherdp.hidden.count": "史詩成就",
+  "advancement.otherdp.hidden.01.title": "書架高處",
+  "advancement.otherdp.hidden.01.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.hidden.02.title": "上面也要看",
+  "advancement.otherdp.hidden.02.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.hidden.03.title": "紅樹下的寶藏",
+  "advancement.otherdp.hidden.03.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.hidden.04.title": "村莊的河道",
+  "advancement.otherdp.hidden.04.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.hidden.05.title": "皇宮的小樹林",
+  "advancement.otherdp.hidden.05.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.hidden.06.title": "探索地下室",
+  "advancement.otherdp.hidden.06.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.hidden.07.title": "飛簷走壁",
+  "advancement.otherdp.hidden.07.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.hidden.08.title": "寶座後的密室",
+  "advancement.otherdp.hidden.08.description": "發現一枚藏在旅途角落的藍金徽章。",
+  "advancement.otherdp.story.mainline.title": "主線成就",
+  "advancement.otherdp.story.mainline.description": "旅途中經歷的主線劇情。",
+  "npc.otherdp.traveler": "【異國人】巴七"
 }
