@@ -1,4 +1,5 @@
 {
+  "mount.onboard": "",
   "menu.game": "",
   "menu.options": "§e選項",
   "options.sounds": "§e音樂與聲音...",
@@ -104,5 +105,7 @@
   "advancement.otherdp.hidden.08.description": "發現一枚藏在旅途角落的藍金徽章。",
   "advancement.otherdp.story.mainline.title": "主線成就",
   "advancement.otherdp.story.mainline.description": "旅途中經歷的主線劇情。",
-  "npc.otherdp.traveler": "【異國人】巴七"
+  "npc.otherdp.traveler": "【異國人】巴七",
+  "options.language": "§e語言...",
+  "gui.experience.level": ""
 }

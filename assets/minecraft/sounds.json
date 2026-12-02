@@ -13758,5 +13758,9 @@
         "volume": 1
       }
     ]
+  },
+  "entity.player.levelup": {
+    "replace": true,
+    "sounds": []
   }
 }

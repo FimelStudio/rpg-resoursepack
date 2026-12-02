@@ -1,4 +1,5 @@
 {
+  "mount.onboard": "",
   "menu.game": "",
   "menu.options": "§e选项",
   "options.sounds": "§e音乐与声音...",
@@ -104,5 +105,7 @@
   "advancement.otherdp.hidden.08.description": "发现一枚藏在旅途角落的蓝金徽章。",
   "advancement.otherdp.story.mainline.title": "主线成就",
   "advancement.otherdp.story.mainline.description": "旅途中经历的主线剧情。",
-  "npc.otherdp.traveler": "【异国人】啥梓"
+  "npc.otherdp.traveler": "【异国人】啥梓",
+  "options.language": "§e语言...",
+  "gui.experience.level": ""
 }

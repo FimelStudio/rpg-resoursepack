@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "rpg:hud/digits.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "0123456789/+"
+      ]
+    }
+  ]
+}

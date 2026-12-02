@@ -1,46 +1,87 @@
 {
-	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
-	"textures": {
-		"0": "aj:blueprint/boss_tachie/boss_tachie_skin",
-		"particle": "minecraft:item/pufferfish"
-	},
-	"display": {
-		"head": {
-			"rotation": [0, 180, 0]
-		}
-	},
-	"elements": [
-		{
-			"from": [8.028, 8.112, 7.8824],
-			"to": [8.112, 8.14, 7.8908],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [8.07, 8.126, 7.888]
-			},
-			"faces": {
-				"north": {
-					"uv": [14.2625, 4.0125, 14.4875, 4.2375],
-					"texture": "#0"
-				}
-			}
-		},
-		{
-			"from": [8.028, 8.14, 7.8824],
-			"to": [8.056, 8.168, 7.8908],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [8.042, 8.154, 7.888]
-			},
-			"faces": {
-				"north": {
-					"uv": [14.2625, 4.0125, 14.4875, 4.2375],
-					"texture": "#0"
-				}
-			}
-		}
-	]
+  "credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+  "textures": {
+    "0": "aj:blueprint/boss_tachie/boss_tachie_skin",
+    "particle": "minecraft:item/pufferfish"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        8.028,
+        8.112,
+        7.8824
+      ],
+      "to": [
+        8.112,
+        8.14,
+        7.8908
+      ],
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "origin": [
+          8.07,
+          8.126,
+          7.888
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            14.2625,
+            4.0125,
+            14.4875,
+            4.2375
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        8.028,
+        8.14,
+        7.8824
+      ],
+      "to": [
+        8.056,
+        8.168,
+        7.8908
+      ],
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "origin": [
+          8.042,
+          8.154,
+          7.888
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            14.2625,
+            4.0125,
+            14.4875,
+            4.2375
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false
+    }
+  ],
+  "gui_light": "front"
 }

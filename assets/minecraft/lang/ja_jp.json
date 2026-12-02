@@ -1,4 +1,5 @@
 {
+  "mount.onboard": "",
   "menu.game": "",
   "menu.options": "§e設定...",
   "options.sounds": "§e音楽とサウンド...",
@@ -104,5 +105,7 @@
   "advancement.otherdp.hidden.08.description": "旅の片隅に隠された青と金のメダルを見つけた。",
   "advancement.otherdp.story.mainline.title": "メインストーリー実績",
   "advancement.otherdp.story.mainline.description": "旅で経験したメインストーリー。",
-  "npc.otherdp.traveler": "【異国人】ダーツォンミン"
+  "npc.otherdp.traveler": "【異国人】ダーツォンミン",
+  "options.language": "§e言語...",
+  "gui.experience.level": ""
 }

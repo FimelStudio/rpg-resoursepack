@@ -1,49 +1,97 @@
 {
-	"textures": {
-		"0": "aj:blueprint/iq3_tachie/iq3_dialogue_eyes_skin",
-		"particle": "minecraft:item/pufferfish"
-	},
-	"display": {
-		"head": {
-			"rotation": [0, 180, 0]
-		}
-	},
-	"elements": [
-		{
-			"from": [8.028, 8, 7.944],
-			"to": [8.168, 8.336, 8.112],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [8.028, 8, 8.028]
-			},
-			"faces": {
-				"north": {
-					"uv": [8.25, 14.5, 8.875, 16],
-					"texture": "#0"
-				},
-				"east": {
-					"uv": [7.5, 14.5, 8.25, 16],
-					"texture": "#0"
-				},
-				"south": {
-					"uv": [9.625, 14.5, 10.25, 16],
-					"texture": "#0"
-				},
-				"west": {
-					"uv": [8.875, 14.5, 9.625, 16],
-					"texture": "#0"
-				},
-				"up": {
-					"uv": [8.875, 14.5, 8.25, 13.75],
-					"texture": "#0"
-				},
-				"down": {
-					"uv": [9.5, 13.75, 8.875, 14.5],
-					"texture": "#0"
-				}
-			}
-		}
-	]
+  "textures": {
+    "0": "aj:blueprint/iq3_tachie/iq3_dialogue_eyes_skin",
+    "particle": "minecraft:item/pufferfish"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        8.028,
+        8,
+        7.944
+      ],
+      "to": [
+        8.168,
+        8.336,
+        8.112
+      ],
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "origin": [
+          8.028,
+          8,
+          8.028
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8.25,
+            14.5,
+            8.875,
+            16
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            7.5,
+            14.5,
+            8.25,
+            16
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9.625,
+            14.5,
+            10.25,
+            16
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8.875,
+            14.5,
+            9.625,
+            16
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8.875,
+            14.5,
+            8.25,
+            13.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            9.5,
+            13.75,
+            8.875,
+            14.5
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false
+    }
+  ],
+  "gui_light": "front"
 }
