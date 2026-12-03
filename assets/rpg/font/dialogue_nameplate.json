@@ -1,0 +1,14 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": 300
+      }
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:default"
+    }
+  ]
+}
