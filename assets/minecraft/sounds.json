@@ -197,7 +197,7 @@
       }
     ]
   },
-    "skdbox.castle1.10": {
+  "skdbox.castle1.10": {
     "sounds": [
       {
         "name": "skdbox/castle1/10",
@@ -8837,7 +8837,7 @@
       }
     ]
   },
-   "skdbox.dark1.3": {
+  "skdbox.dark1.3": {
     "sounds": [
       {
         "name": "skdbox/dark1/3",
@@ -8975,7 +8975,7 @@
   "skdbox.dark1.18": {
     "sounds": [
       {
-        "name": "skdbox/dark1/18",
+        "name": "skdbox/dark1_after/1",
         "pitch": 1,
         "volume": 1
       }
@@ -8984,7 +8984,7 @@
   "skdbox.dark1.19": {
     "sounds": [
       {
-        "name": "skdbox/dark1/19",
+        "name": "skdbox/dark1_after/2",
         "pitch": 1,
         "volume": 1
       }
@@ -8993,7 +8993,7 @@
   "skdbox.dark1.20": {
     "sounds": [
       {
-        "name": "skdbox/dark1/20",
+        "name": "skdbox/dark1_after/3",
         "pitch": 1,
         "volume": 1
       }
@@ -9002,7 +9002,7 @@
   "skdbox.dark1.21": {
     "sounds": [
       {
-        "name": "skdbox/dark1/21",
+        "name": "skdbox/dark1_after/4",
         "pitch": 1,
         "volume": 1
       }
@@ -9011,7 +9011,7 @@
   "skdbox.dark1.22": {
     "sounds": [
       {
-        "name": "skdbox/dark1/22",
+        "name": "skdbox/dark1_after/5",
         "pitch": 1,
         "volume": 1
       }
@@ -9020,7 +9020,7 @@
   "skdbox.dark1.23": {
     "sounds": [
       {
-        "name": "skdbox/dark1/23",
+        "name": "skdbox/dark1_after/6",
         "pitch": 1,
         "volume": 1
       }
@@ -9029,7 +9029,7 @@
   "skdbox.dark1.24": {
     "sounds": [
       {
-        "name": "skdbox/dark1/24",
+        "name": "skdbox/dark1_after/7",
         "pitch": 1,
         "volume": 1
       }
@@ -9038,7 +9038,7 @@
   "skdbox.dark1.25": {
     "sounds": [
       {
-        "name": "skdbox/dark1/25",
+        "name": "skdbox/dark1_after/8",
         "pitch": 1,
         "volume": 1
       }
@@ -9047,7 +9047,7 @@
   "skdbox.dark1.26": {
     "sounds": [
       {
-        "name": "skdbox/dark1/26",
+        "name": "skdbox/dark1_after/9",
         "pitch": 1,
         "volume": 1
       }
@@ -9056,7 +9056,7 @@
   "skdbox.dark1.27": {
     "sounds": [
       {
-        "name": "skdbox/dark1/27",
+        "name": "skdbox/dark1_after/10",
         "pitch": 1,
         "volume": 1
       }
@@ -9065,7 +9065,7 @@
   "skdbox.dark1.28": {
     "sounds": [
       {
-        "name": "skdbox/dark1/28",
+        "name": "skdbox/dark1_after/11",
         "pitch": 1,
         "volume": 1
       }
@@ -9074,7 +9074,7 @@
   "skdbox.dark1.29": {
     "sounds": [
       {
-        "name": "skdbox/dark1/29",
+        "name": "skdbox/dark1_after/12",
         "pitch": 1,
         "volume": 1
       }
@@ -9083,7 +9083,7 @@
   "skdbox.dark1.30": {
     "sounds": [
       {
-        "name": "skdbox/dark1/30",
+        "name": "skdbox/dark1_after/13",
         "pitch": 1,
         "volume": 1
       }
@@ -9092,7 +9092,7 @@
   "skdbox.dark1.31": {
     "sounds": [
       {
-        "name": "skdbox/dark1/31",
+        "name": "skdbox/dark1_after/14",
         "pitch": 1,
         "volume": 1
       }
@@ -9101,7 +9101,7 @@
   "skdbox.dark1.32": {
     "sounds": [
       {
-        "name": "skdbox/dark1/32",
+        "name": "skdbox/dark1_after/15",
         "pitch": 1,
         "volume": 1
       }
@@ -9110,7 +9110,7 @@
   "skdbox.dark1.33": {
     "sounds": [
       {
-        "name": "skdbox/dark1/33",
+        "name": "skdbox/dark1_after/16",
         "pitch": 1,
         "volume": 1
       }
@@ -9119,7 +9119,7 @@
   "skdbox.dark1.34": {
     "sounds": [
       {
-        "name": "skdbox/dark1/34",
+        "name": "skdbox/dark1_after/17",
         "pitch": 1,
         "volume": 1
       }
@@ -9128,7 +9128,7 @@
   "skdbox.dark1.35": {
     "sounds": [
       {
-        "name": "skdbox/dark1/35",
+        "name": "skdbox/dark1_after/18",
         "pitch": 1,
         "volume": 1
       }
@@ -9137,7 +9137,7 @@
   "skdbox.dark1.36": {
     "sounds": [
       {
-        "name": "skdbox/dark1/36",
+        "name": "skdbox/dark1_after/19",
         "pitch": 1,
         "volume": 1
       }
@@ -9146,7 +9146,7 @@
   "skdbox.dark1.37": {
     "sounds": [
       {
-        "name": "skdbox/dark1/37",
+        "name": "skdbox/dark1_after/20",
         "pitch": 1,
         "volume": 1
       }
@@ -9155,7 +9155,7 @@
   "skdbox.dark1.38": {
     "sounds": [
       {
-        "name": "skdbox/dark1/38",
+        "name": "skdbox/dark1_after/21",
         "pitch": 1,
         "volume": 1
       }
@@ -9164,7 +9164,7 @@
   "skdbox.dark1.39": {
     "sounds": [
       {
-        "name": "skdbox/dark1/39",
+        "name": "skdbox/dark1_after/22",
         "pitch": 1,
         "volume": 1
       }
@@ -9173,7 +9173,7 @@
   "skdbox.dark1.40": {
     "sounds": [
       {
-        "name": "skdbox/dark1/40",
+        "name": "skdbox/dark1_after/23",
         "pitch": 1,
         "volume": 1
       }
@@ -9182,7 +9182,7 @@
   "skdbox.dark1.41": {
     "sounds": [
       {
-        "name": "skdbox/dark1/41",
+        "name": "skdbox/dark1_after/24",
         "pitch": 1,
         "volume": 1
       }
@@ -9191,7 +9191,7 @@
   "skdbox.dark1.42": {
     "sounds": [
       {
-        "name": "skdbox/dark1/42",
+        "name": "skdbox/dark1_after/25",
         "pitch": 1,
         "volume": 1
       }
@@ -9200,7 +9200,7 @@
   "skdbox.dark1.43": {
     "sounds": [
       {
-        "name": "skdbox/dark1/43",
+        "name": "skdbox/dark1_after/26",
         "pitch": 1,
         "volume": 1
       }
@@ -9209,7 +9209,7 @@
   "skdbox.dark1.44": {
     "sounds": [
       {
-        "name": "skdbox/dark1/44",
+        "name": "skdbox/dark1_after/27",
         "pitch": 1,
         "volume": 1
       }
@@ -9218,7 +9218,7 @@
   "skdbox.dark1.45": {
     "sounds": [
       {
-        "name": "skdbox/dark1/45",
+        "name": "skdbox/dark1_after/28",
         "pitch": 1,
         "volume": 1
       }
@@ -9227,7 +9227,7 @@
   "skdbox.dark1.46": {
     "sounds": [
       {
-        "name": "skdbox/dark1/46",
+        "name": "skdbox/dark1_after/29",
         "pitch": 1,
         "volume": 1
       }
@@ -9236,7 +9236,7 @@
   "skdbox.dark1.47": {
     "sounds": [
       {
-        "name": "skdbox/dark1/47",
+        "name": "skdbox/dark1_after/30",
         "pitch": 1,
         "volume": 1
       }
@@ -9245,7 +9245,7 @@
   "skdbox.dark1.48": {
     "sounds": [
       {
-        "name": "skdbox/dark1/48",
+        "name": "skdbox/dark1_after/31",
         "pitch": 1,
         "volume": 1
       }
@@ -9254,7 +9254,7 @@
   "skdbox.dark1.49": {
     "sounds": [
       {
-        "name": "skdbox/dark1/49",
+        "name": "skdbox/dark1_after/32",
         "pitch": 1,
         "volume": 1
       }
@@ -9263,7 +9263,7 @@
   "skdbox.dark1.50": {
     "sounds": [
       {
-        "name": "skdbox/dark1/50",
+        "name": "skdbox/dark1_after/33",
         "pitch": 1,
         "volume": 1
       }
@@ -9272,7 +9272,7 @@
   "skdbox.dark1.51": {
     "sounds": [
       {
-        "name": "skdbox/dark1/51",
+        "name": "skdbox/dark1_after/34",
         "pitch": 1,
         "volume": 1
       }
@@ -9281,7 +9281,7 @@
   "skdbox.dark1.52": {
     "sounds": [
       {
-        "name": "skdbox/dark1/52",
+        "name": "skdbox/dark1_after/35",
         "pitch": 1,
         "volume": 1
       }
@@ -9290,7 +9290,7 @@
   "skdbox.dark1.53": {
     "sounds": [
       {
-        "name": "skdbox/dark1/53",
+        "name": "skdbox/dark1_after/36",
         "pitch": 1,
         "volume": 1
       }
@@ -9299,7 +9299,7 @@
   "skdbox.dark1.54": {
     "sounds": [
       {
-        "name": "skdbox/dark1/54",
+        "name": "skdbox/dark1_after/37",
         "pitch": 1,
         "volume": 1
       }
@@ -9308,7 +9308,7 @@
   "skdbox.dark1.55": {
     "sounds": [
       {
-        "name": "skdbox/dark1/55",
+        "name": "skdbox/dark1_after/38",
         "pitch": 1,
         "volume": 1
       }
@@ -9317,7 +9317,7 @@
   "skdbox.dark1.56": {
     "sounds": [
       {
-        "name": "skdbox/dark1/56",
+        "name": "skdbox/dark1_after/39",
         "pitch": 1,
         "volume": 1
       }
@@ -9326,7 +9326,7 @@
   "skdbox.dark1.57": {
     "sounds": [
       {
-        "name": "skdbox/dark1/57",
+        "name": "skdbox/dark1_after/40",
         "pitch": 1,
         "volume": 1
       }
@@ -13390,5 +13390,377 @@
         "volume": 1
       }
     ]
+  },
+  "entity.player.hurt_on_fire": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": ""
+      }
+    ]
+  },
+  "skdbox.dark1_after.1": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/1",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.2": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/2",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.3": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/3",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.4": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/4",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.5": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/5",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.6": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/6",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.7": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/7",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.8": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/8",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.9": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/9",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.10": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/10",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.11": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/11",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.12": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/12",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.13": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/13",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.14": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/14",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.15": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/15",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.16": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/16",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.17": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/17",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.18": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/18",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.19": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/19",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.20": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/20",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.21": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/21",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.22": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/22",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.23": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/23",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.24": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/24",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.25": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/25",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.26": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/26",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.27": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/27",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.28": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/28",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.29": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/29",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.30": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/30",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.31": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/31",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.32": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/32",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.33": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/33",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.34": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/34",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.35": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/35",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.36": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/36",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.37": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/37",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.38": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/38",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.39": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/39",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "skdbox.dark1_after.40": {
+    "sounds": [
+      {
+        "name": "skdbox/dark1_after/40",
+        "pitch": 1,
+        "volume": 1
+      }
+    ]
+  },
+  "entity.player.levelup": {
+    "replace": true,
+    "sounds": []
   }
 }

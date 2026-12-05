@@ -1,0 +1,79 @@
+{
+  "ambientocclusion": false,
+  "gui_light": "front",
+  "textures": {
+    "asset": "mob:item/queenboss/seeker_eye",
+    "particle": "#asset"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#asset",
+          "uv": [
+            2,
+            4,
+            4,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            4,
+            2,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#asset",
+          "uv": [
+            6,
+            4,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#asset",
+          "uv": [
+            4,
+            4,
+            6,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#asset",
+          "uv": [
+            4,
+            4,
+            2,
+            0
+          ]
+        },
+        "down": {
+          "texture": "#asset",
+          "uv": [
+            6,
+            0,
+            4,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

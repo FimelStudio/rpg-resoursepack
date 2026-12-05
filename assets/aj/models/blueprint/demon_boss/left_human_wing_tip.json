@@ -1,0 +1,146 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"0": "aj:blueprint/demon_boss/demonboss_atlas",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [
+				0,
+				180,
+				0
+			]
+		}
+	},
+	"elements": [
+		{
+			"from": [
+				3.72721,
+				3.28099,
+				7.57272
+			],
+			"to": [
+				4.7954,
+				12.29173,
+				9.0682
+			],
+			"rotation": {
+				"x": 5.55124,
+				"y": -7.18895,
+				"z": 104.67941,
+				"origin": [
+					4.2613,
+					7.78636,
+					8.32046
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						1.15625,
+						2.14063,
+						1.23438,
+						2.5
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"east": {
+					"uv": [
+						1.28125,
+						2.14063,
+						1.35938,
+						2.5
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"south": {
+					"uv": [
+						1.40625,
+						2.14063,
+						1.48438,
+						2.5
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"west": {
+					"uv": [
+						1.53125,
+						2.14063,
+						1.60938,
+						2.5
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"up": {
+					"uv": [
+						1.53125,
+						4.75,
+						1.60938,
+						4.82813
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"down": {
+					"uv": [
+						1.65625,
+						4.75,
+						1.73438,
+						4.82813
+					],
+					"texture": "#0",
+					"tintindex": 0
+				}
+			}
+		},
+		{
+			"from": [
+				-0.27854,
+				-11.70827,
+				8.26705
+			],
+			"to": [
+				8,
+				9.97617,
+				8.26705
+			],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [
+					10.6705,
+					-0.86605,
+					8.26705
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						2.4878,
+						8,
+						4,
+						12
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"south": {
+					"uv": [
+						4,
+						8,
+						2.4878,
+						12
+					],
+					"texture": "#0",
+					"tintindex": 0
+				}
+			}
+		}
+	]
+}

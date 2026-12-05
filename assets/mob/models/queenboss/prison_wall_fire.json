@@ -1,0 +1,80 @@
+{
+  "ambientocclusion": false,
+  "gui_light": "front",
+  "textures": {
+    "asset": "mob:item/queenboss/prison_wall_fire",
+    "particle": "#asset",
+    "side": "mob:item/queenboss/prison_wall_fire"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        24
+      ],
+      "shade": false,
+      "faces": {
+        "up": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#asset",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"1": "aj:blueprint/queen_human/queenboss_atlas",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [
+				0,
+				180,
+				0
+			]
+		}
+	},
+	"elements": [
+		{
+			"from": [
+				5.8,
+				4.766,
+				4.98753
+			],
+			"to": [
+				8.2,
+				6.734,
+				10.01247
+			],
+			"rotation": {
+				"x": 63.57703,
+				"y": -116.56505,
+				"z": 0,
+				"origin": [
+					7,
+					5.75,
+					7.5
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"east": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"south": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"west": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"up": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"down": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				}
+			}
+		},
+		{
+			"from": [
+				3.98,
+				0.386,
+				3.98753
+			],
+			"to": [
+				6.02,
+				2.114,
+				9.01247
+			],
+			"rotation": {
+				"x": 63.57703,
+				"y": -116.56505,
+				"z": 0,
+				"origin": [
+					5,
+					1.25,
+					6.5
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"east": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"south": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"west": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"up": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"down": {
+					"uv": [
+						10.75,
+						0.8125,
+						13.5625,
+						3.625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				}
+			}
+		},
+		{
+			"from": [
+				5.232,
+				3.44,
+				0.96706
+			],
+			"to": [
+				6.768,
+				3.56,
+				11.01694
+			],
+			"rotation": {
+				"x": 63.57703,
+				"y": -116.56505,
+				"z": 0,
+				"origin": [
+					6,
+					3.5,
+					5.992
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						8.75,
+						0.5625,
+						9.6875,
+						5.375
+					],
+					"texture": "#1",
+					"tintindex": 0
+				},
+				"south": {
+					"uv": [
+						8.75,
+						0.5625,
+						9.6875,
+						5.375
+					],
+					"texture": "#1",
+					"tintindex": 0
+				}
+			}
+		}
+	]
+}

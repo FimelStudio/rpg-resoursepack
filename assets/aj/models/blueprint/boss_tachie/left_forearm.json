@@ -1,82 +1,168 @@
 {
-	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
-	"textures": {
-		"0": "aj:blueprint/boss_tachie/boss_tachie_skin",
-		"particle": "minecraft:item/pufferfish"
-	},
-	"display": {
-		"head": {
-			"rotation": [0, 180, 0]
-		}
-	},
-	"elements": [
-		{
-			"from": [7.944, 7.832, 7.944],
-			"to": [8.056, 8, 8.056],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [7.832, 7.496, 8]
-			},
-			"faces": {
-				"north": {
-					"uv": [9, 14.5, 10, 16],
-					"texture": "#0"
-				},
-				"east": {
-					"uv": [8, 14.5, 9, 16],
-					"texture": "#0"
-				},
-				"south": {
-					"uv": [11, 14.5, 12, 16],
-					"texture": "#0"
-				},
-				"west": {
-					"uv": [10, 14.5, 11, 16],
-					"texture": "#0"
-				},
-				"up": {
-					"uv": [10, 13, 9, 12],
-					"texture": "#0"
-				},
-				"down": {
-					"uv": [11, 12, 10, 13],
-					"texture": "#0"
-				}
-			}
-		},
-		{
-			"from": [7.937, 7.825, 7.93672],
-			"to": [8.063, 8, 8.06328],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [7.832, 7.496, 8]
-			},
-			"faces": {
-				"north": {
-					"uv": [13, 14.5, 14, 16],
-					"texture": "#0"
-				},
-				"east": {
-					"uv": [12, 14.5, 13, 16],
-					"texture": "#0"
-				},
-				"south": {
-					"uv": [15, 14.5, 16, 16],
-					"texture": "#0"
-				},
-				"west": {
-					"uv": [14, 14.5, 15, 16],
-					"texture": "#0"
-				},
-				"down": {
-					"uv": [15, 12, 14, 13],
-					"texture": "#0"
-				}
-			}
-		}
-	]
+  "credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+  "textures": {
+    "0": "aj:blueprint/boss_tachie/boss_tachie_skin",
+    "particle": "minecraft:item/pufferfish"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        7.944,
+        7.832,
+        7.944
+      ],
+      "to": [
+        8.056,
+        8,
+        8.056
+      ],
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "origin": [
+          7.832,
+          7.496,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            14.5,
+            10,
+            16
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8,
+            14.5,
+            9,
+            16
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            11,
+            14.5,
+            12,
+            16
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            10,
+            14.5,
+            11,
+            16
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            10,
+            13,
+            9,
+            12
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            11,
+            12,
+            10,
+            13
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false
+    },
+    {
+      "from": [
+        7.937,
+        7.825,
+        7.93672
+      ],
+      "to": [
+        8.063,
+        8,
+        8.06328
+      ],
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "origin": [
+          7.832,
+          7.496,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            14.5,
+            14,
+            16
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            12,
+            14.5,
+            13,
+            16
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            15,
+            14.5,
+            16,
+            16
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            14,
+            14.5,
+            15,
+            16
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            15,
+            12,
+            14,
+            13
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false
+    }
+  ],
+  "gui_light": "front"
 }

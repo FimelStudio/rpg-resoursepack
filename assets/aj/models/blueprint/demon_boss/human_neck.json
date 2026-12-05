@@ -1,0 +1,102 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"0": "aj:blueprint/demon_boss/demonboss_atlas",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [
+				0,
+				180,
+				0
+			]
+		}
+	},
+	"elements": [
+		{
+			"from": [
+				4.8,
+				7.4,
+				4.8
+			],
+			"to": [
+				11.2,
+				13.4,
+				10.8
+			],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [
+					8,
+					10.4,
+					7.8
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						15.0625,
+						3.75,
+						15.20313,
+						3.89063
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"east": {
+					"uv": [
+						15.25,
+						3.75,
+						15.39063,
+						3.89063
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"south": {
+					"uv": [
+						15.4375,
+						3.75,
+						15.57813,
+						3.89063
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"west": {
+					"uv": [
+						15.625,
+						3.75,
+						15.76563,
+						3.89063
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"up": {
+					"uv": [
+						15.8125,
+						3.75,
+						15.95313,
+						3.89063
+					],
+					"texture": "#0",
+					"tintindex": 0
+				},
+				"down": {
+					"uv": [
+						0.03125,
+						3.96875,
+						0.17188,
+						4.10938
+					],
+					"texture": "#0",
+					"tintindex": 0
+				}
+			}
+		}
+	]
+}

@@ -1,91 +1,198 @@
 {
-	"model": {
-		"type": "minecraft:select",
-		"property": "minecraft:custom_model_data",
-		"cases": [
-			{
-				"when": "AJ_INTERNAL_EMPTY",
-				"model": {
-					"type": "minecraft:empty"
-				}
-			},
-			{
-				"when": "trader1",
-				"model": {
-					"type": "minecraft:model",
-					"model": "aj:blueprint/noeye_tachie/trader1/head",
-					"tints": [
-						{"type": "minecraft:dye", "default": [1, 1, 1]}
-					]
-				}
-			},
-			{
-				"when": "trader2",
-				"model": {
-					"type": "minecraft:model",
-					"model": "aj:blueprint/noeye_tachie/trader2/head",
-					"tints": [
-						{"type": "minecraft:dye", "default": [1, 1, 1]}
-					]
-				}
-			},
-			{
-				"when": "crazy",
-				"model": {
-					"type": "minecraft:model",
-					"model": "aj:blueprint/noeye_tachie/crazy/head",
-					"tints": [
-						{"type": "minecraft:dye", "default": [1, 1, 1]}
-					]
-				}
-			},
-			{
-				"when": "chengzi",
-				"model": {
-					"type": "minecraft:model",
-					"model": "aj:blueprint/noeye_tachie/chengzi/head",
-					"tints": [
-						{"type": "minecraft:dye", "default": [1, 1, 1]}
-					]
-				}
-			},
-			{
-				"when": "ylong",
-				"model": {
-					"type": "minecraft:model",
-					"model": "aj:blueprint/noeye_tachie/ylong/head",
-					"tints": [
-						{"type": "minecraft:dye", "default": [1, 1, 1]}
-					]
-				}
-			},
-			{
-				"when": "crystal",
-				"model": {
-					"type": "minecraft:model",
-					"model": "aj:blueprint/noeye_tachie/crystal/head",
-					"tints": [
-						{"type": "minecraft:dye", "default": [1, 1, 1]}
-					]
-				}
-			},
-			{
-				"when": "villagerhead",
-				"model": {
-					"type": "minecraft:model",
-					"model": "aj:blueprint/noeye_tachie/villagerhead/head",
-					"tints": [
-						{"type": "minecraft:dye", "default": [1, 1, 1]}
-					]
-				}
-			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "aj:blueprint/noeye_tachie/head",
-			"tints": [
-				{"type": "minecraft:dye", "default": [1, 1, 1]}
-			]
-		}
-	}
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "AJ_INTERNAL_EMPTY",
+        "model": {
+          "type": "minecraft:empty"
+        }
+      },
+      {
+        "when": "trader1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/trader1/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "trader2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/trader2/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "crazy",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/crazy/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "chengzi",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/chengzi/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "ylong",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/ylong/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/crystal/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "villagerhead",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/villagerhead/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "treehey",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/treehey/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "elowell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/elowell/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "traveler",
+        "model": {
+          "type": "minecraft:model",
+          "model": "aj:blueprint/noeye_tachie/traveler/head",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "aj:blueprint/noeye_tachie/head",
+      "tints": [
+        {
+          "type": "minecraft:dye",
+          "default": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  }
 }

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:skdbox/dialogbox",
+  "textures": {
+    "0": "minecraft:item/skdbox.nameplate",
+    "particle": "minecraft:item/skdbox.nameplate"
+  }
+}

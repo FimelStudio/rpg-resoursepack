@@ -1,0 +1,120 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"1": "aj:blueprint/queen_human/queenboss_atlas",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [
+				0,
+				180,
+				0
+			]
+		}
+	},
+	"elements": [
+		{
+			"from": [
+				7.50431,
+				-2.99138,
+				-14.70984
+			],
+			"to": [
+				8.49569,
+				3.47414,
+				-14.65812
+			],
+			"rotation": {
+				"x": -18.88227,
+				"y": 0,
+				"z": 0,
+				"origin": [
+					8,
+					0.24138,
+					-14.68398
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						11.99375,
+						11.99375,
+						12.00625,
+						12.00625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				}
+			}
+		},
+		{
+			"from": [
+				7.13793,
+				2.82759,
+				-16
+			],
+			"to": [
+				8.86207,
+				13.17241,
+				-15.94828
+			],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [
+					8,
+					8,
+					-15.97414
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						11.99375,
+						11.99375,
+						12.00625,
+						12.00625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				}
+			}
+		},
+		{
+			"from": [
+				7.50431,
+				12.52586,
+				-14.70984
+			],
+			"to": [
+				8.49569,
+				18.99138,
+				-14.65812
+			],
+			"rotation": {
+				"x": 18.88227,
+				"y": 0,
+				"z": 0,
+				"origin": [
+					8,
+					15.75862,
+					-14.68398
+				]
+			},
+			"faces": {
+				"north": {
+					"uv": [
+						11.99375,
+						11.99375,
+						12.00625,
+						12.00625
+					],
+					"texture": "#1",
+					"tintindex": 0
+				}
+			}
+		}
+	]
+}

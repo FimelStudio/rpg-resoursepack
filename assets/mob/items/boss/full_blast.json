@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mob:boss/full_blast"
+  },
+  "hand_animation_on_swap": false
+}

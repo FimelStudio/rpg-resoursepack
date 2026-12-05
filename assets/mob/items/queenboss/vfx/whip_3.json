@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mob:queenboss/vfx/whip_3"
+  },
+  "hand_animation_on_swap": false
+}

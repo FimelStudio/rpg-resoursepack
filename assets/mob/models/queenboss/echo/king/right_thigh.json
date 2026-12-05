@@ -1,0 +1,96 @@
+{
+  "credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+  "textures": {
+    "particle": "mob:item/queenboss/summon_king",
+    "solid": "mob:item/queenboss/summon_king"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        4.3,
+        -8.65956,
+        -3.1
+      ],
+      "to": [
+        17.3,
+        9.25956,
+        11.1
+      ],
+      "rotation": {
+        "x": -147.75545,
+        "y": -31.14239,
+        "z": -9.21039,
+        "origin": [
+          10.8,
+          0.3,
+          4
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            11,
+            0,
+            13,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "east": {
+          "uv": [
+            11,
+            0,
+            13,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "south": {
+          "uv": [
+            11,
+            0,
+            13,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "west": {
+          "uv": [
+            11,
+            0,
+            13,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "up": {
+          "uv": [
+            11,
+            0,
+            13,
+            2
+          ],
+          "texture": "#solid"
+        },
+        "down": {
+          "uv": [
+            11,
+            0,
+            13,
+            2
+          ],
+          "texture": "#solid"
+        }
+      }
+    }
+  ]
+}

@@ -1,49 +1,97 @@
 {
-	"textures": {
-		"0": "aj:blueprint/masha_tachie/masha_dialogue_crying_loop_skin",
-		"particle": "minecraft:item/pufferfish"
-	},
-	"display": {
-		"head": {
-			"rotation": [0, 180, 0]
-		}
-	},
-	"elements": [
-		{
-			"from": [7.916, 8.028, 7.916],
-			"to": [8.084, 8.112, 8.112],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [8, 7.076, 8.028]
-			},
-			"faces": {
-				"north": {
-					"uv": [13.375, 3.75, 14.125, 4.125],
-					"texture": "#0"
-				},
-				"east": {
-					"uv": [12.5, 3.75, 13.375, 4.125],
-					"texture": "#0"
-				},
-				"south": {
-					"uv": [15, 3.75, 15.75, 4.125],
-					"texture": "#0"
-				},
-				"west": {
-					"uv": [14.125, 3.75, 15, 4.125],
-					"texture": "#0"
-				},
-				"up": {
-					"uv": [14.125, 3.75, 13.375, 2.875],
-					"texture": "#0"
-				},
-				"down": {
-					"uv": [14.875, 2.875, 14.125, 3.75],
-					"texture": "#0"
-				}
-			}
-		}
-	]
+  "textures": {
+    "0": "aj:blueprint/masha_tachie/masha_dialogue_crying_loop_skin",
+    "particle": "minecraft:item/pufferfish"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        7.916,
+        8.028,
+        7.916
+      ],
+      "to": [
+        8.084,
+        8.112,
+        8.112
+      ],
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "origin": [
+          8,
+          7.076,
+          8.028
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13.375,
+            3.75,
+            14.125,
+            4.125
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            12.5,
+            3.75,
+            13.375,
+            4.125
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            15,
+            3.75,
+            15.75,
+            4.125
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            14.125,
+            3.75,
+            15,
+            4.125
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.125,
+            3.75,
+            13.375,
+            2.875
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            14.875,
+            2.875,
+            14.125,
+            3.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false
+    }
+  ],
+  "gui_light": "front"
 }

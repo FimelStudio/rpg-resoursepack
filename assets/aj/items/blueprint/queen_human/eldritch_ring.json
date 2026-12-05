@@ -1,0 +1,35 @@
+{
+	"model": {
+		"type": "minecraft:condition",
+		"property": "minecraft:custom_model_data",
+		"index": 0,
+		"on_true": {
+			"type": "minecraft:model",
+			"model": "aj:blueprint/queen_human/eldritch_ring",
+			"tints": [
+				{
+					"type": "minecraft:constant",
+					"value": [
+						1,
+						0.55,
+						0.55
+					]
+				}
+			]
+		},
+		"on_false": {
+			"type": "minecraft:model",
+			"model": "aj:blueprint/queen_human/eldritch_ring",
+			"tints": [
+				{
+					"type": "minecraft:dye",
+					"default": [
+						1,
+						1,
+						1
+					]
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,96 @@
+{
+  "credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+  "textures": {
+    "particle": "mob:item/queenboss/summon_demon",
+    "solid": "mob:item/queenboss/summon_demon"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        4.4,
+        -2.32034,
+        1.7
+      ],
+      "to": [
+        11,
+        8.72034,
+        9.3
+      ],
+      "rotation": {
+        "x": -151.76124,
+        "y": 12.88851,
+        "z": 3.25487,
+        "origin": [
+          7.7,
+          3.2,
+          5.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            12.75,
+            2.90625,
+            12.89063,
+            3.14063
+          ],
+          "texture": "#solid"
+        },
+        "east": {
+          "uv": [
+            12.9375,
+            2.90625,
+            13.10938,
+            3.14063
+          ],
+          "texture": "#solid"
+        },
+        "south": {
+          "uv": [
+            13.15625,
+            2.90625,
+            13.29688,
+            3.14063
+          ],
+          "texture": "#solid"
+        },
+        "west": {
+          "uv": [
+            13.34375,
+            2.90625,
+            13.51563,
+            3.14063
+          ],
+          "texture": "#solid"
+        },
+        "up": {
+          "uv": [
+            0.4375,
+            3.75,
+            0.57813,
+            3.92188
+          ],
+          "texture": "#solid"
+        },
+        "down": {
+          "uv": [
+            0.625,
+            3.75,
+            0.76563,
+            3.92188
+          ],
+          "texture": "#solid"
+        }
+      }
+    }
+  ]
+}

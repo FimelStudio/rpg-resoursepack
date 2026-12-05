@@ -1,0 +1,6 @@
+{
+	"parent": "aj:blueprint/noeye_tachie/head",
+	"textures": {
+		"0": "aj:blueprint/noeye_tachie/noeye_elowell"
+	}
+}

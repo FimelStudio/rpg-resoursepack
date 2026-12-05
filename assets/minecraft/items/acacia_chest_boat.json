@@ -1,16 +1,26 @@
 {
-    "model": {
-      "type": "select",
-      "property": "custom_model_data",
-      "fallback": {"type": "model","model": "minecraft:item/acacia_chest_boat"},
-      "cases": [
-        {
-          "when": "skdbox.dialogbox",
-          "model": {
-            "type": "model",
-            "model": "minecraft:skdbox/dialogbox"
-          }
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "minecraft:item/acacia_chest_boat"
+    },
+    "cases": [
+      {
+        "when": "skdbox.dialogbox",
+        "model": {
+          "type": "model",
+          "model": "minecraft:skdbox/dialogbox"
         }
-      ]
-    }
+      },
+      {
+        "when": "skdbox.nameplate",
+        "model": {
+          "type": "model",
+          "model": "minecraft:skdbox/nameplate"
+        }
+      }
+    ]
   }
+}
