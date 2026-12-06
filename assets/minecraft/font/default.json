@@ -2,6 +2,15 @@
   "providers": [
     {
       "type": "bitmap",
+      "file": "minecraft:font/ksb-white.png",
+      "chars": [
+        "\ue065"
+      ],
+      "height": 48,
+      "ascent": 12
+    },
+    {
+      "type": "bitmap",
       "file": "font/fimel_logo.png",
       "chars": [
         "\ue002"
