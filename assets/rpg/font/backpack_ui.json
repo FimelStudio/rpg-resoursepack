@@ -12,8 +12,8 @@
     {
       "type": "bitmap",
       "file": "rpg:gui/backpack_panel.png",
-      "height": 162,
-      "ascent": 7,
+      "height": 170,
+      "ascent": 11,
       "chars": [
         ""
       ]
@@ -28,6 +28,8 @@
         "": 2,
         "": 202,
         "": 18,
+        "": -9,
+        "": -10,
         "": 0,
         "": -1,
         "": -2,

@@ -15,5 +15,8 @@
   "rpg.accessory.effects_hint": "Amethyst shards and amber activate in this row.",
   "rpg.accessory.spell_hint": "Each spell item slot: +10 maximum mana.",
   "rpg.accessory.lock_hint": "Fixed placeholder; automatic pickup skips empty slots.",
-  "rpg.backpack.storage_label": "Backpack"
+  "rpg.backpack.storage_label": "Backpack",
+  "rpg.lottery.sold_out": "This prize is sold out. No emerald was charged.",
+  "rpg.lottery.no_money": "You need 1 emerald to draw.",
+  "rpg.lottery.unavailable": "The wheel is unavailable. No emerald was charged."
 }

@@ -15,5 +15,8 @@
   "rpg.accessory.effects_hint": "この列でアメジストと琥珀の効果が有効",
   "rpg.accessory.spell_hint": "呪文アイテム1枠につき最大マナ +10",
   "rpg.accessory.lock_hint": "固定表示・移動不可。空き枠は自動回収の対象外。",
-  "rpg.backpack.storage_label": "バックパック"
+  "rpg.backpack.storage_label": "バックパック",
+  "rpg.lottery.sold_out": "この景品は品切れです。エメラルドは消費されません。",
+  "rpg.lottery.no_money": "抽選にはエメラルドが1個必要です。",
+  "rpg.lottery.unavailable": "抽選は現在利用できません。エメラルドは消費されません。"
 }

@@ -15,5 +15,8 @@
   "rpg.accessory.effects_hint": "紫水晶碎片、琥珀放在此排时生效",
   "rpg.accessory.spell_hint": "每格法术物品：法力值上限 +10",
   "rpg.accessory.lock_hint": "占位无法移动；自动拾取跳过空饰品位",
-  "rpg.backpack.storage_label": "背包"
+  "rpg.backpack.storage_label": "背包",
+  "rpg.lottery.sold_out": "这个商品没有了，本次不扣除绿宝石。",
+  "rpg.lottery.no_money": "需要 1 颗绿宝石才能抽奖。",
+  "rpg.lottery.unavailable": "转盘暂不可用，本次不扣除绿宝石。"
 }

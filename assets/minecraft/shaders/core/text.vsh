@@ -92,18 +92,6 @@ void main() {
         vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
     }
 
-    // BACKPACK_FOCUS_COVER: plain_message gains a native white focus outline.
-    // Draw its padded backdrop over that outline without changing text hit areas.
-    bool backpackBackdrop = abs(Color.r - 249.0 / 255.0) < 0.001
-        && abs(Color.g - 1.0 / 255.0) < 0.001 && abs(Color.b - 1.0 / 255.0) < 0.001;
-    if (backpackBackdrop) {
-        int ci = gl_VertexID % 4;
-        vec2 corner = vec2(ci >= 2 ? 1.0 : 0.0, ci == 1 || ci == 2 ? 1.0 : 0.0);
-        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
-        gl_Position.xy += (corner - vec2(0.5)) * vec2(10.0 * guiPixel.x, -8.0 * guiPixel.y) * gl_Position.w;
-        vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
-    }
-
     // Fixed-width energy feedback remains independent of translated keybind widths.
     bool energyNotice = abs(Color.r - 251.0 / 255.0) < 0.001
         && abs(Color.g - 1.0 / 255.0) < 0.001 && abs(Color.b - 1.0 / 255.0) < 0.001;
