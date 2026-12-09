@@ -1,0 +1,19 @@
+{
+  "rpg.backpack.open": "Backpack",
+  "rpg.backpack.deposit_hint": "Click with an item to store it directly.",
+  "rpg.backpack.title": "Backpack  ·  27 slots",
+  "rpg.backpack.instructions": "Top: backpack. Below: inventory. Click to move.",
+  "rpg.backpack.inventory_label": "Inventory",
+  "rpg.backpack.item": "Item",
+  "rpg.backpack.full": "Backpack is full!",
+  "rpg.backpack.inventory_full": "Inventory is full. Free a slot first.",
+  "rpg.backpack.open_hint": "Click empty-handed to open the 27-slot backpack.",
+  "rpg.backpack.lock_hint": "Fixed entry; cannot be moved. No automatic pickup.",
+  "rpg.accessory.empty": "Empty accessory slot",
+  "rpg.accessory.manual_hint": "Click with an accessory or ordinary item to place it.",
+  "rpg.accessory.remove_hint": "The empty placeholder returns after removal.",
+  "rpg.accessory.effects_hint": "Amethyst shards and amber activate in this row.",
+  "rpg.accessory.spell_hint": "Each spell item slot: +10 maximum mana.",
+  "rpg.accessory.lock_hint": "Fixed placeholder; automatic pickup skips empty slots.",
+  "rpg.backpack.storage_label": "Backpack"
+}

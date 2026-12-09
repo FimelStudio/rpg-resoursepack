@@ -1,0 +1,103 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/allay.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/cryofsea.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/explosion.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/eye.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/flamefield.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/icefield.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/senbonzakura.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/sonicboom.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/brave_sword.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/lightning_sword.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:skill/wind_mace.png",
+      "ascent": 22,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

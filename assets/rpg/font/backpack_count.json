@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "rpg:gui/backpack_count.png",
+      "height": 5,
+      "ascent": -5,
+      "chars": [
+        "0123456789+"
+      ]
+    }
+  ]
+}

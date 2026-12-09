@@ -25,10 +25,14 @@ out float cylindricalVertexDistance;
 out vec4 vertexColor;
 out vec2 texCoord0;
 flat out float skDialogUnlit;
+flat out float rpgSkillShade;
+out vec2 rpgSkillUV;
 
 void main() {
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
     skDialogUnlit = 0.0;
+    rpgSkillShade = -1.0;
+    rpgSkillUV = vec2(0.0);
 
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
     sphericalVertexDistance = fog_spherical_distance(Position);
@@ -43,6 +47,76 @@ void main() {
 #endif
 
 #if defined(IS_GUI)
+
+    // SKILL_HUD_26_2: use the same bottom-centre GUI anchor as health/energy.
+    int skillRow = int(round(Color.g * 255.0));
+    int shadowRows = int(round(Color.b * 255.0));
+    bool skillIcon = abs(Color.r - 253.0 / 255.0) < 0.001
+        && skillRow >= 1 && skillRow <= 2 && shadowRows <= 32;
+    if (skillIcon) {
+        int ci = gl_VertexID % 4;
+        vec2 corner = vec2(ci >= 2 ? 1.0 : 0.0, ci == 1 || ci == 2 ? 1.0 : 0.0);
+        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+        vec2 screen = 2.0 / guiPixel;
+        vec2 pixel = vec2(screen.x * 0.5 - 120.0, screen.y - (skillRow == 1 ? 23.0 : 46.0)) + corner * 22.0;
+        gl_Position.xy = vec2(pixel.x * guiPixel.x - 1.0, 1.0 - pixel.y * guiPixel.y) * gl_Position.w;
+        vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
+        rpgSkillShade = float(shadowRows) / 32.0;
+        rpgSkillUV = corner;
+    }
+    bool skillKey = abs(Color.r - 252.0 / 255.0) < 0.001
+        && abs(Color.b - 1.0 / 255.0) < 0.001 && skillRow >= 1 && skillRow <= 3;
+    if (skillKey) {
+        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+        // Preserve the native translated/rebound glyph layout.
+        // Keep a gap beside the icon; bring the short F label into the same column.
+        float xShift = skillRow == 1 ? -126.0 : -132.0;
+        float yShift = skillRow == 1 ? 55.0 : 33.0;
+        gl_Position.xy += vec2(xShift * guiPixel.x, -yShift * guiPixel.y) * gl_Position.w;
+        vertexColor = skillRow == 1 ? vec4(1.0, 0.9, 0.45, Color.a) : vec4(0.55, 0.95, 1.0, Color.a);
+        if (skillRow == 3) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+    }
+
+    // Backpack dialog item sprites are native atlas text objects (8px); expand
+    // their visible quad to 16px inside the 20px slot, preserving button layout.
+    bool backpackItem = abs(Color.r - 250.0 / 255.0) < 0.001
+        && (abs(Color.g - 1.0 / 255.0) < 0.001 || abs(Color.g - 2.0 / 255.0) < 0.001) && abs(Color.b - 1.0 / 255.0) < 0.001;
+    if (backpackItem) {
+        int ci = gl_VertexID % 4;
+        vec2 corner = vec2(ci >= 2 ? 1.0 : 0.0, ci == 1 || ci == 2 ? 1.0 : 0.0);
+        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+        gl_Position.xy += (corner - vec2(0.5)) * vec2(8.0 * guiPixel.x, -8.0 * guiPixel.y) * gl_Position.w;
+        // BODY_GRID_ICON: centre 16px sprites in the two-line 18px cell.
+        if (abs(Color.g - 2.0 / 255.0) < 0.001) gl_Position.y -= 5.0 * guiPixel.y * gl_Position.w;
+        gl_Position.z += 0.00001 * gl_Position.w;
+        vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
+    }
+
+    // BACKPACK_FOCUS_COVER: plain_message gains a native white focus outline.
+    // Draw its padded backdrop over that outline without changing text hit areas.
+    bool backpackBackdrop = abs(Color.r - 249.0 / 255.0) < 0.001
+        && abs(Color.g - 1.0 / 255.0) < 0.001 && abs(Color.b - 1.0 / 255.0) < 0.001;
+    if (backpackBackdrop) {
+        int ci = gl_VertexID % 4;
+        vec2 corner = vec2(ci >= 2 ? 1.0 : 0.0, ci == 1 || ci == 2 ? 1.0 : 0.0);
+        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+        gl_Position.xy += (corner - vec2(0.5)) * vec2(10.0 * guiPixel.x, -8.0 * guiPixel.y) * gl_Position.w;
+        vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
+    }
+
+    // Fixed-width energy feedback remains independent of translated keybind widths.
+    bool energyNotice = abs(Color.r - 251.0 / 255.0) < 0.001
+        && abs(Color.g - 1.0 / 255.0) < 0.001 && abs(Color.b - 1.0 / 255.0) < 0.001;
+    if (energyNotice) {
+        int ci = gl_VertexID % 4;
+        vec2 corner = vec2(ci >= 2 ? 1.0 : 0.0, ci == 1 || ci == 2 ? 1.0 : 0.0);
+        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+        vec2 screen = 2.0 / guiPixel;
+        vec2 pixel = vec2(screen.x * 0.5 - 80.0, screen.y - 78.0) + corner * vec2(160.0, 16.0);
+        gl_Position.xy = vec2(pixel.x * guiPixel.x - 1.0, 1.0 - pixel.y * guiPixel.y) * gl_Position.w;
+        vertexColor = vec4(1.0, 0.3, 0.3, Color.a);
+    }
+
     // BetterTitle-inspired screen anchoring, isolated to the RPG HUD marker colors.
     int hudSlot = int(round(Color.g * 255.0));
     bool rpgHud = abs(Color.r - 254.0 / 255.0) < 0.001 && abs(Color.b - 1.0 / 255.0) < 0.001 && hudSlot >= 1 && hudSlot <= 27;

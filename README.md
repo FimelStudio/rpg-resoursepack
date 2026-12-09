@@ -1,3 +1,5 @@
+> 本项目清理记录（2026-12-09）：未使用的独立 `space:default` 字体定义已备份移除。以下保留原字体库说明，其中显式使用 `space:default` 的示例不再直接适用于当前项目。`minecraft:default` 仍引用 `space:font/splitter.png`，该纹理及 `space` 命名空间保留。
+
 Negative Space Font
 ===================
 

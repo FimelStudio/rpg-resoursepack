@@ -1,0 +1,16 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "rpg:hud/energy_notice.png",
+      "height": 16,
+      "ascent": 14,
+      "chars": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}

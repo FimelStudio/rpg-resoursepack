@@ -17,6 +17,8 @@ in float cylindricalVertexDistance;
 in vec4 vertexColor;
 in vec2 texCoord0;
 flat in float skDialogUnlit;
+flat in float rpgSkillShade;
+in vec2 rpgSkillUV;
 
 out vec4 fragColor;
 
@@ -26,6 +28,11 @@ void main() {
 #else
     vec4 texColor = texture(Sampler0, texCoord0);
 #endif
+
+    // Reveal top to bottom, leaving a shrinking dark strip along the bottom.
+    if (rpgSkillShade > 0.0 && rpgSkillUV.y >= 1.0 - rpgSkillShade) {
+        texColor.rgb *= 0.28;
+    }
 
     // Keep glyph texture colour and animation alpha. Never change depth,
     // position, blending or the selected/unselected option colours.

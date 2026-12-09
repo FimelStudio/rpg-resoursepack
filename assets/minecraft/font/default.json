@@ -78,12 +78,12 @@
       "height": 1024,
       "ascent": 512,
       "chars": [
-        ""
+        "\ue010"
       ]
     },
     {
       "chars": [
-        ""
+        "\uea50"
       ],
       "file": "minecraft:font/skdbox/chatbox.png",
       "height": 128,
@@ -92,7 +92,7 @@
     },
     {
       "chars": [
-        ""
+        "\uea51"
       ],
       "file": "minecraft:font/skdbox/chatbox0.png",
       "height": 128,
@@ -101,7 +101,7 @@
     },
     {
       "chars": [
-        ""
+        "\uea52"
       ],
       "file": "minecraft:font/skdbox/option0.png",
       "height": 24,
@@ -110,7 +110,7 @@
     },
     {
       "chars": [
-        ""
+        "\uea53"
       ],
       "file": "minecraft:font/skdbox/option1.png",
       "height": 24,

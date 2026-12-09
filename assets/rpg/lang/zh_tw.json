@@ -1,0 +1,19 @@
+{
+  "rpg.backpack.open": "背包",
+  "rpg.backpack.deposit_hint": "拿著物品點擊：直接存入背包",
+  "rpg.backpack.title": "背包  ·  27 格",
+  "rpg.backpack.instructions": "上方背包 · 下方物品欄 · 點擊存取",
+  "rpg.backpack.inventory_label": "物品欄",
+  "rpg.backpack.item": "物品",
+  "rpg.backpack.full": "背包已滿！",
+  "rpg.backpack.inventory_full": "物品欄已滿，請先空出一格。",
+  "rpg.backpack.open_hint": "空手點擊：開啟 27 格背包",
+  "rpg.backpack.lock_hint": "固定入口，無法移動；不會自動收取掉落物",
+  "rpg.accessory.empty": "空飾品位",
+  "rpg.accessory.manual_hint": "拿著飾品或普通物品點擊此格即可放入",
+  "rpg.accessory.remove_hint": "取走物品後恢復空飾品位",
+  "rpg.accessory.effects_hint": "紫水晶碎片、琥珀放在此排時生效",
+  "rpg.accessory.spell_hint": "每格法術物品：法力值上限 +10",
+  "rpg.accessory.lock_hint": "佔位無法移動；自動拾取略過空飾品位",
+  "rpg.backpack.storage_label": "背包"
+}
