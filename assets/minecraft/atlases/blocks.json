@@ -1,9 +1,264 @@
 {
-	"sources": [
-		{
-			"type": "directory",
-			"source": "blueprint",
-			"prefix": "blueprint/"
-		}
-	]
+  "sources": [
+    {
+      "type": "directory",
+      "source": "blueprint",
+      "prefix": "blueprint/"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/dark_oak_planks",
+      "sprite": "minecraft:block/dark_oak_planks"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af001",
+      "sprite": "minecraft:nw/af/af001"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af003",
+      "sprite": "minecraft:nw/af/af003"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af009",
+      "sprite": "minecraft:nw/af/af009"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af010",
+      "sprite": "minecraft:nw/af/af010"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af015",
+      "sprite": "minecraft:nw/af/af015"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af024",
+      "sprite": "minecraft:nw/af/af024"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af025",
+      "sprite": "minecraft:nw/af/af025"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af030",
+      "sprite": "minecraft:nw/af/af030"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/af/af030a",
+      "sprite": "minecraft:nw/af/af030a"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f033",
+      "sprite": "minecraft:nw/block/f033"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f092",
+      "sprite": "minecraft:nw/block/f092"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f096",
+      "sprite": "minecraft:nw/block/f096"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f099",
+      "sprite": "minecraft:nw/block/f099"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f100",
+      "sprite": "minecraft:nw/block/f100"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f101",
+      "sprite": "minecraft:nw/block/f101"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f102",
+      "sprite": "minecraft:nw/block/f102"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f103",
+      "sprite": "minecraft:nw/block/f103"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f104",
+      "sprite": "minecraft:nw/block/f104"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f105",
+      "sprite": "minecraft:nw/block/f105"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f106",
+      "sprite": "minecraft:nw/block/f106"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f110",
+      "sprite": "minecraft:nw/block/f110"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f114",
+      "sprite": "minecraft:nw/block/f114"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f116",
+      "sprite": "minecraft:nw/block/f116"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f120",
+      "sprite": "minecraft:nw/block/f120"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/block/f139",
+      "sprite": "minecraft:nw/block/f139"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/food/a029",
+      "sprite": "minecraft:nw/food/a029"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/food/a032",
+      "sprite": "minecraft:nw/food/a032"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/food/a043",
+      "sprite": "minecraft:nw/food/a043"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/food/a093",
+      "sprite": "minecraft:nw/food/a093"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/guadeng",
+      "sprite": "minecraft:nw/livehouse/guadeng"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/guadeng2",
+      "sprite": "minecraft:nw/livehouse/guadeng2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/guadeng_",
+      "sprite": "minecraft:nw/livehouse/guadeng_"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/guadeng_big1png",
+      "sprite": "minecraft:nw/livehouse/guadeng_big1png"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/mochabafei",
+      "sprite": "minecraft:nw/livehouse/mochabafei"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/tomo1",
+      "sprite": "minecraft:nw/livehouse/tomo1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/tomo2",
+      "sprite": "minecraft:nw/livehouse/tomo2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/livehouse/tomo3",
+      "sprite": "minecraft:nw/livehouse/tomo3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/mmzfun/mmz008",
+      "sprite": "minecraft:nw/mmzfun/mmz008"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/mygo_mujica/anno1",
+      "sprite": "minecraft:nw/mygo_mujica/anno1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/mygo_mujica/anno2",
+      "sprite": "minecraft:nw/mygo_mujica/anno2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/mygo_mujica/anno3",
+      "sprite": "minecraft:nw/mygo_mujica/anno3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/deco1",
+      "sprite": "minecraft:nw/psfun/deco1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/deco2",
+      "sprite": "minecraft:nw/psfun/deco2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/deco2a",
+      "sprite": "minecraft:nw/psfun/deco2a"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/deco3",
+      "sprite": "minecraft:nw/psfun/deco3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/deco4a",
+      "sprite": "minecraft:nw/psfun/deco4a"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/deco5",
+      "sprite": "minecraft:nw/psfun/deco5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/sofa",
+      "sprite": "minecraft:nw/psfun/sofa"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/psfun/taideng2",
+      "sprite": "minecraft:nw/psfun/taideng2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:nw/zh/zh010",
+      "sprite": "minecraft:nw/zh/zh010"
+    }
+  ]
 }
