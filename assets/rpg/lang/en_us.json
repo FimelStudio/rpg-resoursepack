@@ -18,5 +18,6 @@
   "rpg.backpack.storage_label": "Backpack",
   "rpg.lottery.sold_out": "This prize is sold out. No emerald was charged.",
   "rpg.lottery.no_money": "You need 1 emerald to draw.",
-  "rpg.lottery.unavailable": "The wheel is unavailable. No emerald was charged."
+  "rpg.lottery.unavailable": "The wheel is unavailable. No emerald was charged.",
+  "rpg.accessory.fixed": "Fixed"
 }

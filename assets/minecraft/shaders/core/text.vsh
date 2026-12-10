@@ -64,6 +64,20 @@ void main() {
         rpgSkillShade = float(shadowRows) / 32.0;
         rpgSkillUV = corner;
     }
+    // Cost digits share the energy HUD atlas; units are right-aligned in each icon.
+    int costPlace = int(round(Color.b * 255.0));
+    bool skillCost = abs(Color.r - 249.0 / 255.0) < 0.001
+        && skillRow >= 1 && skillRow <= 2 && costPlace >= 0 && costPlace <= 3;
+    if (skillCost) {
+        int ci = gl_VertexID % 4;
+        vec2 corner = vec2(ci >= 2 ? 1.0 : 0.0, ci == 1 || ci == 2 ? 1.0 : 0.0);
+        vec2 guiPixel = vec2(ProjMat[0][0], -ProjMat[1][1]);
+        vec2 screen = 2.0 / guiPixel;
+        vec2 pixel = vec2(screen.x * 0.5 - 103.0 - float(costPlace) * 3.0,
+            screen.y - (skillRow == 1 ? 23.0 : 46.0) + 15.0) + corner * vec2(4.0, 6.0);
+        gl_Position.xy = vec2(pixel.x * guiPixel.x - 1.0, 1.0 - pixel.y * guiPixel.y) * gl_Position.w;
+        vertexColor = vec4(0.70, 0.94, 1.0, Color.a);
+    }
     bool skillKey = abs(Color.r - 252.0 / 255.0) < 0.001
         && abs(Color.b - 1.0 / 255.0) < 0.001 && skillRow >= 1 && skillRow <= 3;
     if (skillKey) {

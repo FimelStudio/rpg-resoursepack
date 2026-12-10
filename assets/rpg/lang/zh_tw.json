@@ -18,5 +18,6 @@
   "rpg.backpack.storage_label": "背包",
   "rpg.lottery.sold_out": "這個商品沒有了，本次不扣除綠寶石。",
   "rpg.lottery.no_money": "需要 1 顆綠寶石才能抽獎。",
-  "rpg.lottery.unavailable": "轉盤暫不可用，本次不扣除綠寶石。"
+  "rpg.lottery.unavailable": "轉盤暫不可用，本次不扣除綠寶石。",
+  "rpg.accessory.fixed": "已固定"
 }

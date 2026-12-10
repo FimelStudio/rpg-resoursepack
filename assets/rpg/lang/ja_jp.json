@@ -18,5 +18,6 @@
   "rpg.backpack.storage_label": "バックパック",
   "rpg.lottery.sold_out": "この景品は品切れです。エメラルドは消費されません。",
   "rpg.lottery.no_money": "抽選にはエメラルドが1個必要です。",
-  "rpg.lottery.unavailable": "抽選は現在利用できません。エメラルドは消費されません。"
+  "rpg.lottery.unavailable": "抽選は現在利用できません。エメラルドは消費されません。",
+  "rpg.accessory.fixed": "固定済み"
 }
