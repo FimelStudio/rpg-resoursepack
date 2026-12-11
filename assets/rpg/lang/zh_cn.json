@@ -12,7 +12,7 @@
   "rpg.accessory.empty": "空饰品位",
   "rpg.accessory.manual_hint": "拿着饰品或普通物品点击此格即可放入",
   "rpg.accessory.remove_hint": "取走物品后恢复空饰品位",
-  "rpg.accessory.effects_hint": "紫水晶碎片、琥珀放在此排时生效",
+  "rpg.accessory.effects_hint": "饰品或法术物品放在此排时生效",
   "rpg.accessory.spell_hint": "每格法术物品：法力值上限 +10",
   "rpg.accessory.lock_hint": "占位无法移动；自动拾取跳过空饰品位",
   "rpg.backpack.storage_label": "背包",

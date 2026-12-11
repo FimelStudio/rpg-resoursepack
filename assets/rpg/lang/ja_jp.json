@@ -12,7 +12,7 @@
   "rpg.accessory.empty": "空のアクセサリー枠",
   "rpg.accessory.manual_hint": "装飾品や通常アイテムを持ってクリックして配置",
   "rpg.accessory.remove_hint": "取り出すと空き枠の表示に戻ります",
-  "rpg.accessory.effects_hint": "この列でアメジストと琥珀の効果が有効",
+  "rpg.accessory.effects_hint": "この列で装飾品や呪文アイテムの効果が有効",
   "rpg.accessory.spell_hint": "呪文アイテム1枠につき最大マナ +10",
   "rpg.accessory.lock_hint": "固定表示・移動不可。空き枠は自動回収の対象外。",
   "rpg.backpack.storage_label": "バックパック",
