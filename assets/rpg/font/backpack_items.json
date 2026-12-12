@@ -143,6 +143,15 @@
         ""
       ],
       "ascent": 6
+    },
+    {
+      "height": 16,
+      "ascent": 6,
+      "type": "bitmap",
+      "chars": [
+        ""
+      ],
+      "file": "rpg:gui/accessory_icons.png"
     }
   ]
 }

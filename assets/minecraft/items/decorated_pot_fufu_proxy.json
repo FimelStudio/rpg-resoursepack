@@ -1,0 +1,1 @@
+{"model":{"fallback":{"type":"minecraft:special","base":"minecraft:item/decorated_pot","model":{"type":"minecraft:decorated_pot"}},"property":"minecraft:display_context","cases":[{"when":"fixed","model":{"tints":[{"value":-1,"type":"minecraft:constant"}],"model":"rpg:item/fufu_activation","type":"minecraft:model"}}],"type":"minecraft:select"}}

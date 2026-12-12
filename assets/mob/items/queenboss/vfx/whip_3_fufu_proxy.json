@@ -1,0 +1,1 @@
+{"hand_animation_on_swap":false,"model":{"fallback":{"type":"minecraft:model","model":"mob:queenboss/vfx/whip_3"},"property":"minecraft:display_context","cases":[{"when":"fixed","model":{"tints":[{"value":-1,"type":"minecraft:constant"}],"model":"rpg:item/fufu_activation","type":"minecraft:model"}}],"type":"minecraft:select"}}
