@@ -12,7 +12,7 @@
   "rpg.accessory.empty": "Empty accessory slot",
   "rpg.accessory.manual_hint": "Click with an accessory or ordinary item to place it.",
   "rpg.accessory.remove_hint": "The empty placeholder returns after removal.",
-  "rpg.accessory.effects_hint": "Amethyst shards and amber activate in this row.",
+  "rpg.accessory.effects_hint": "Accessories and spell items take effect in this row.",
   "rpg.accessory.spell_hint": "Each spell item slot: +10 maximum mana.",
   "rpg.accessory.lock_hint": "Fixed placeholder; automatic pickup skips empty slots.",
   "rpg.backpack.storage_label": "Backpack",
