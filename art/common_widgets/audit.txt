@@ -1,0 +1,27 @@
+UI 风格覆盖检查，2026-12-12
+已统一 30 张通用控件贴图。原有按钮三种状态继续沿用；保留原版尺寸及全部九宫格缩放参数。
+覆盖：滑动条底槽/滑块、输入框、勾选框、滚动条、选项卡、翻页箭头、锁定/解锁及关闭图标等。
+对照图 before-after.png：左侧原版，右侧新样式。
+以下容器背景未被资源包覆盖，仍使用原版；本检查依据当前版本资源文件，尚未逐界面进入游戏验收：
+assets/minecraft/textures/gui/container/anvil.png
+assets/minecraft/textures/gui/container/beacon.png
+assets/minecraft/textures/gui/container/blast_furnace.png
+assets/minecraft/textures/gui/container/brewing_stand.png
+assets/minecraft/textures/gui/container/cartography_table.png
+assets/minecraft/textures/gui/container/crafter.png
+assets/minecraft/textures/gui/container/crafting_table.png
+assets/minecraft/textures/gui/container/dispenser.png
+assets/minecraft/textures/gui/container/enchanting_table.png
+assets/minecraft/textures/gui/container/furnace.png
+assets/minecraft/textures/gui/container/gamemode_switcher.png
+assets/minecraft/textures/gui/container/generic_54.png
+assets/minecraft/textures/gui/container/grindstone.png
+assets/minecraft/textures/gui/container/hopper.png
+assets/minecraft/textures/gui/container/horse.png
+assets/minecraft/textures/gui/container/loom.png
+assets/minecraft/textures/gui/container/nautilus.png
+assets/minecraft/textures/gui/container/shulker_box.png
+assets/minecraft/textures/gui/container/smithing.png
+assets/minecraft/textures/gui/container/smoker.png
+assets/minecraft/textures/gui/container/stonecutter.png
+其余未统一的面板包括配方书部分覆盖层/筛选器、物品悬停框、右上角通知及社交面板；功能插图与状态图案不应只因保留原版就判定不协调。
