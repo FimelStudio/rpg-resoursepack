@@ -152,6 +152,15 @@
         ""
       ],
       "file": "rpg:gui/accessory_icons.png"
+    },
+    {
+      "type": "bitmap",
+      "file": "rpg:item/lucius_relic.png",
+      "height": 16,
+      "ascent": 6,
+      "chars": [
+        ""
+      ]
     }
   ]
 }

@@ -42,5 +42,7 @@
   "advancement.otherdp.side.05_deep_sea.title": "深海の呼び声",
   "advancement.otherdp.side.05_deep_sea.description": "深海からの呼び声に応える。",
   "advancement.otherdp.side.06_easteregg.title": "物語の外へ",
-  "advancement.otherdp.side.06_easteregg.description": "最後の本を読み、おまけ部屋への入口を開く。"
+  "advancement.otherdp.side.06_easteregg.description": "最後の本を読み、おまけ部屋への入口を開く。",
+  "advancement.otherdp.side.07_journey_meaning.title": "旅の意味",
+  "advancement.otherdp.side.07_journey_meaning.description": "ルキウスの遺品を石像の手に戻す。"
 }

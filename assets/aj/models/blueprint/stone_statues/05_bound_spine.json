@@ -1,85 +1,16 @@
 {
-	"textures": {
-		"0": "aj:blueprint/stone_statues/stone_statues",
-		"particle": "minecraft:item/pufferfish"
-	},
-	"display": {
-		"head": {
-			"rotation": [0, 180, 0]
-		}
-	},
-	"elements": [
-		{
-			"from": [7.3838, 7.6208, 1.4825],
-			"to": [8.6162, 8.1896, 14.5175],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [8, 8, 8]
-			},
-			"faces": {
-				"north": {
-					"uv": [3.75, 8.5625, 3.79688, 8.59375],
-					"texture": "#0"
-				},
-				"east": {
-					"uv": [3.75, 8.5625, 3.79688, 8.59375],
-					"texture": "#0"
-				},
-				"south": {
-					"uv": [3.75, 8.5625, 3.79688, 8.59375],
-					"texture": "#0"
-				},
-				"west": {
-					"uv": [3.75, 8.5625, 3.79688, 8.59375],
-					"texture": "#0"
-				},
-				"up": {
-					"uv": [5.375, 5.75, 5.42188, 6.29688],
-					"texture": "#0"
-				},
-				"down": {
-					"uv": [5.375, 5.75, 5.42188, 6.29688],
-					"texture": "#0"
-				}
-			}
-		},
-		{
-			"from": [7.763, 8.2607, 2.2883],
-			"to": [8.237, 8.9243, 13.7117],
-			"rotation": {
-				"x": 0,
-				"y": 0,
-				"z": 0,
-				"origin": [8, 8, 8]
-			},
-			"faces": {
-				"north": {
-					"uv": [3.8125, 8.5625, 3.82813, 8.59375],
-					"texture": "#0"
-				},
-				"east": {
-					"uv": [3.8125, 8.5625, 3.82813, 8.59375],
-					"texture": "#0"
-				},
-				"south": {
-					"uv": [3.8125, 8.5625, 3.82813, 8.59375],
-					"texture": "#0"
-				},
-				"west": {
-					"uv": [3.8125, 8.5625, 3.82813, 8.59375],
-					"texture": "#0"
-				},
-				"up": {
-					"uv": [8.5, 4, 8.51563, 4.46875],
-					"texture": "#0"
-				},
-				"down": {
-					"uv": [8.5, 4, 8.51563, 4.46875],
-					"texture": "#0"
-				}
-			}
-		}
-	]
+  "textures": {
+    "0": "aj:blueprint/stone_statues/stone_statues",
+    "particle": "minecraft:item/pufferfish"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    }
+  },
+  "elements": []
 }
