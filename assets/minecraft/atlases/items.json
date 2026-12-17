@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/spruce_planks",
+      "sprite": "pm:item/director/desk_wood"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rpg:brave",
+      "sprite": "pm:item/director/brave"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rpg:masha",
+      "sprite": "pm:item/director/masha"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "aj:blueprint/masha_tachie/masha_dialogue_crying_loop_skin",
+      "sprite": "pm:item/director/masha_parts"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:gui/title/background/panorama_0",
+      "sprite": "pm:item/director/panorama_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:gui/title/background/panorama_3",
+      "sprite": "pm:item/director/panorama_3"
+    }
+  ]
+}

@@ -1,0 +1,857 @@
+{
+  "credit": "NyaaWorks / 16-bit Samurai · Java Player Pose / 歪浪Ylong · crystal215",
+  "textures": {
+    "sanjiaojia": "pm:item/director/sanjiaojia",
+    "particle": "#sanjiaojia"
+  },
+  "ambientocclusion": false,
+  "display": {
+    "fixed": {
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        7.0,
+        15.5,
+        7.0
+      ],
+      "to": [
+        9.0,
+        16.0,
+        9.0
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            2,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            6.5,
+            9,
+            7
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            6,
+            9,
+            6.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            7,
+            9,
+            7.5
+          ]
+        },
+        "up": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            2,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            0,
+            7.5,
+            2,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.0,
+        14.0,
+        7.0
+      ],
+      "to": [
+        9.0,
+        14.5,
+        9.0
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            4,
+            2,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7.5,
+            2.5,
+            9.5,
+            3
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7.5,
+            2,
+            9.5,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7.5,
+            3,
+            9.5,
+            3.5
+          ]
+        },
+        "up": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6,
+            2,
+            4,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7.5,
+            3.5,
+            9.5,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        13.5,
+        7.5
+      ],
+      "to": [
+        8.5,
+        15.5,
+        8.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            8.5,
+            1,
+            7.5,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6,
+            5.5,
+            7,
+            7.5
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            2.5,
+            6,
+            3.5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            0,
+            7.5,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            8.5,
+            1,
+            7.5,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            2,
+            7.5,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        8.0,
+        7.75
+      ],
+      "to": [
+        8.25,
+        13.5,
+        8.25
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            5.5,
+            7.5,
+            5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            5.5,
+            2,
+            6,
+            7.5
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            5,
+            2,
+            5.5,
+            7.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6,
+            0,
+            6.5,
+            5.5
+          ]
+        },
+        "up": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            5.5,
+            6.5,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            2,
+            6,
+            2.5,
+            11.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        7.525937,
+        8.887227
+      ],
+      "to": [
+        8.25,
+        14.775937,
+        9.887227
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            0,
+            0,
+            1,
+            7.5
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            4.5,
+            9.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4.5,
+            2,
+            5,
+            9.5
+          ]
+        },
+        "up": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            1,
+            0,
+            0,
+            7.5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          11.150937,
+          9.387227
+        ],
+        "x": -22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        8.0,
+        8.776464,
+        8.008044
+      ],
+      "to": [
+        8.0,
+        9.526464,
+        10.008044
+      ],
+      "faces": {
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            4,
+            9,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            5,
+            9.5,
+            6
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          9.151464,
+          9.008044
+        ],
+        "x": -22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        6.112773,
+        7.525937,
+        7.75
+      ],
+      "to": [
+        7.112773,
+        14.775937,
+        8.25
+      ],
+      "faces": {
+        "down": {
+          "rotation": 270,
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            4.5,
+            9.5
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            1,
+            0,
+            0,
+            7.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            0,
+            0,
+            1,
+            7.5
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4.5,
+            2,
+            5,
+            9.5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.612773,
+          11.150937,
+          8.0
+        ],
+        "x": 0.0,
+        "y": -0.0,
+        "z": -22.5
+      }
+    },
+    {
+      "from": [
+        5.991956,
+        8.776464,
+        8.0
+      ],
+      "to": [
+        7.991956,
+        9.526464,
+        8.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            5,
+            9.5,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            4,
+            9,
+            5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.991956,
+          9.151464,
+          8.0
+        ],
+        "x": 0.0,
+        "y": -0.0,
+        "z": -22.5
+      }
+    },
+    {
+      "from": [
+        7.75,
+        7.525937,
+        6.112773
+      ],
+      "to": [
+        8.25,
+        14.775937,
+        7.112773
+      ],
+      "faces": {
+        "down": {
+          "rotation": 180,
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            1,
+            0,
+            0,
+            7.5
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4.5,
+            2,
+            5,
+            9.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            4.5,
+            9.5
+          ]
+        },
+        "up": {
+          "rotation": 180,
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            0,
+            0,
+            1,
+            7.5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          11.150937,
+          6.612773
+        ],
+        "x": 22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        8.0,
+        8.776464,
+        5.991956
+      ],
+      "to": [
+        8.0,
+        9.526464,
+        7.991956
+      ],
+      "faces": {
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            5,
+            9.5,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            4,
+            9,
+            5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          9.151464,
+          6.991956
+        ],
+        "x": 22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        8.887227,
+        7.525937,
+        7.75
+      ],
+      "to": [
+        9.887227,
+        14.775937,
+        8.25
+      ],
+      "faces": {
+        "down": {
+          "rotation": 90,
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4.5,
+            2,
+            5,
+            9.5
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            0,
+            0,
+            1,
+            7.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            1,
+            0,
+            0,
+            7.5
+          ]
+        },
+        "up": {
+          "rotation": 270,
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            7,
+            3.5,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            4.5,
+            9.5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.387227,
+          11.150937,
+          8.0
+        ],
+        "x": 0.0,
+        "y": -0.0,
+        "z": 22.5
+      }
+    },
+    {
+      "from": [
+        8.008044,
+        8.776464,
+        8.0
+      ],
+      "to": [
+        10.008044,
+        9.526464,
+        8.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            4,
+            9,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            5,
+            9.5,
+            6
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.008044,
+          9.151464,
+          8.0
+        ],
+        "x": 0.0,
+        "y": -0.0,
+        "z": 22.5
+      }
+    },
+    {
+      "from": [
+        6.5,
+        14.898214,
+        7.653802
+      ],
+      "to": [
+        7.0,
+        15.398214,
+        11.153802
+      ],
+      "faces": {
+        "down": {
+          "rotation": 90,
+          "texture": "#sanjiaojia",
+          "uv": [
+            10,
+            2,
+            6.5,
+            2.5
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            10,
+            2,
+            6.5,
+            2.5
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            2,
+            7,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            9.5,
+            2,
+            10,
+            2.5
+          ]
+        },
+        "up": {
+          "rotation": 90,
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            2,
+            10,
+            2.5
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            6.5,
+            2,
+            10,
+            2.5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.75,
+          15.148214,
+          9.403802
+        ],
+        "x": 22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "credit": "NyaaWorks / 16-bit Samurai · Java Player Pose / 歪浪Ylong · crystal215",
+  "textures": {
+    "rouguangdeng": "pm:item/director/rouguangdeng",
+    "particle": "#rouguangdeng"
+  },
+  "ambientocclusion": false,
+  "display": {
+    "fixed": {
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        7.5,
+        8.0,
+        7.5
+      ],
+      "to": [
+        8.5,
+        14.0,
+        8.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            8,
+            7.5,
+            7.5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            6.5,
+            4,
+            7,
+            7
+          ]
+        },
+        "north": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            6,
+            4,
+            6.5,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            7,
+            4,
+            7.5,
+            7
+          ]
+        },
+        "up": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            8,
+            7.5,
+            7.5,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            6,
+            7,
+            6.5,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.0,
+        12.5,
+        7.0
+      ],
+      "to": [
+        9.0,
+        13.5,
+        9.0
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            8.5,
+            4,
+            7.5,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            7.5,
+            5.5,
+            8.5,
+            6
+          ]
+        },
+        "north": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            5.5
+          ]
+        },
+        "south": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            7.5,
+            6,
+            8.5,
+            6.5
+          ]
+        },
+        "up": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            7.5,
+            8,
+            6.5,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            7.5,
+            6.5,
+            8.5,
+            7
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          13.0,
+          8.0
+        ],
+        "x": -22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        4.0,
+        8.313889,
+        3.03702
+      ],
+      "to": [
+        12.0,
+        16.313889,
+        7.03702
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            10,
+            2,
+            6,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            4,
+            0,
+            6,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            0,
+            4,
+            4,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            10,
+            2,
+            6,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#rouguangdeng",
+          "uv": [
+            4,
+            4,
+            6,
+            8
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          12.313889,
+          5.03702
+        ],
+        "x": -22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    }
+  ]
+}

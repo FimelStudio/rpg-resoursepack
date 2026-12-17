@@ -1,0 +1,146 @@
+{
+  "credit": "NyaaWorks / 16-bit Samurai · Java Player Pose / 歪浪Ylong · crystal215",
+  "textures": {
+    "sanjiaojia": "pm:item/director/sanjiaojia",
+    "particle": "#sanjiaojia"
+  },
+  "ambientocclusion": false,
+  "display": {
+    "fixed": {
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        7.0,
+        14.0,
+        7.0
+      ],
+      "to": [
+        9.0,
+        14.5,
+        9.0
+      ],
+      "faces": {
+        "down": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            2,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            6.5,
+            9,
+            7
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            6,
+            9,
+            6.5
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            7,
+            7,
+            9,
+            7.5
+          ]
+        },
+        "up": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            4,
+            2,
+            2,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            0,
+            7.5,
+            2,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        8.0,
+        7.5
+      ],
+      "to": [
+        8.5,
+        16.0,
+        8.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            10,
+            0,
+            11,
+            8
+          ]
+        },
+        "north": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            10,
+            0,
+            11,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            10,
+            0,
+            11,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            2.5,
+            0.5,
+            3.5,
+            1.5
+          ]
+        },
+        "west": {
+          "texture": "#sanjiaojia",
+          "uv": [
+            10,
+            0,
+            11,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

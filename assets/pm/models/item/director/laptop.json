@@ -1,0 +1,313 @@
+{
+  "credit": "NyaaWorks / 16-bit Samurai · Java Player Pose / 歪浪Ylong · crystal215",
+  "textures": {
+    "laptop1": "pm:item/director/laptop1",
+    "laptop2": "pm:item/director/laptop2",
+    "laptop3": "pm:item/director/laptop3",
+    "skin": "pm:item/crystal215",
+    "title": "pm:item/director/title",
+    "particle": "#skin"
+  },
+  "ambientocclusion": false,
+  "display": {
+    "fixed": {
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        3.97461,
+        7.999997,
+        10.000001
+      ],
+      "to": [
+        12.02344,
+        12.999997,
+        10.500001
+      ],
+      "faces": {
+        "down": {
+          "texture": "#laptop2",
+          "uv": [
+            8,
+            5,
+            4,
+            5.25
+          ]
+        },
+        "east": {
+          "texture": "#laptop2",
+          "uv": [
+            0,
+            6,
+            0.25,
+            8.5
+          ]
+        },
+        "north": {
+          "texture": "#laptop2",
+          "uv": [
+            0,
+            0,
+            4,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#laptop2",
+          "uv": [
+            0,
+            2.5,
+            4,
+            5
+          ]
+        },
+        "up": {
+          "texture": "#laptop2",
+          "uv": [
+            4,
+            5.25,
+            0,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#laptop2",
+          "uv": [
+            0.25,
+            6,
+            0.5,
+            8.5
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.999025,
+          10.499997,
+          10.250001
+        ],
+        "x": 22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        4.0,
+        8.0,
+        4.5
+      ],
+      "to": [
+        12.0,
+        8.5,
+        9.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#laptop2",
+          "uv": [
+            8,
+            2.5,
+            4,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#laptop2",
+          "uv": [
+            0.5,
+            6,
+            3,
+            6.25
+          ]
+        },
+        "north": {
+          "texture": "#laptop2",
+          "uv": [
+            0,
+            5.25,
+            4,
+            5.5
+          ]
+        },
+        "south": {
+          "texture": "#laptop2",
+          "uv": [
+            4,
+            5.25,
+            8,
+            5.5
+          ]
+        },
+        "up": {
+          "texture": "#laptop2",
+          "uv": [
+            8,
+            2.5,
+            4,
+            0
+          ]
+        },
+        "west": {
+          "texture": "#laptop2",
+          "uv": [
+            3,
+            6,
+            5.5,
+            6.25
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.975,
+        8.583335,
+        10.098534
+      ],
+      "to": [
+        12.0225,
+        13.083335,
+        10.098534
+      ],
+      "faces": {
+        "north": {
+          "texture": "#skin",
+          "uv": [
+            2.52,
+            3.02,
+            2.73,
+            3.23
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.99875,
+          10.833335,
+          10.098534
+        ],
+        "x": 22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        5.070769,
+        8.598118,
+        10.086986
+      ],
+      "to": [
+        10.929231,
+        13.078118,
+        10.086986
+      ],
+      "faces": {
+        "north": {
+          "texture": "#title",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          10.838118,
+          10.086986
+        ],
+        "x": 22.5,
+        "y": -0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "from": [
+        4.5,
+        8.51,
+        6.5
+      ],
+      "to": [
+        11.5,
+        8.51,
+        9.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#laptop3",
+          "uv": [
+            7,
+            7,
+            0,
+            4.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.0,
+        8.51,
+        4.5
+      ],
+      "to": [
+        10.0,
+        8.51,
+        6.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#laptop3",
+          "uv": [
+            4,
+            8.5,
+            0,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.0,
+        8.55,
+        9.125
+      ],
+      "to": [
+        11.0,
+        8.55,
+        9.41346
+      ],
+      "faces": {
+        "down": {
+          "texture": "#laptop1",
+          "uv": [
+            12,
+            1,
+            0,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#laptop1",
+          "uv": [
+            12,
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

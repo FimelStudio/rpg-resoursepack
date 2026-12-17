@@ -1,0 +1,111 @@
+{
+  "credit": "NyaaWorks / 16-bit Samurai · Java Player Pose / 歪浪Ylong · crystal215",
+  "textures": {
+    "ending": "pm:item/director/ending",
+    "final_boss": "pm:item/director/final_boss",
+    "particle": "#ending"
+  },
+  "ambientocclusion": false,
+  "display": {
+    "fixed": {
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        8.0,
+        7.114015
+      ],
+      "to": [
+        9.5,
+        8.025,
+        8.885985
+      ],
+      "faces": {
+        "up": {
+          "texture": "#ending",
+          "uv": [
+            11.277,
+            7.364,
+            11.287,
+            7.376
+          ]
+        },
+        "down": {
+          "texture": "#ending",
+          "uv": [
+            11.277,
+            7.364,
+            11.287,
+            7.376
+          ]
+        },
+        "north": {
+          "texture": "#ending",
+          "uv": [
+            11.277,
+            7.364,
+            11.287,
+            7.376
+          ]
+        },
+        "south": {
+          "texture": "#ending",
+          "uv": [
+            11.277,
+            7.364,
+            11.287,
+            7.376
+          ]
+        },
+        "east": {
+          "texture": "#ending",
+          "uv": [
+            11.277,
+            7.364,
+            11.287,
+            7.376
+          ]
+        },
+        "west": {
+          "texture": "#ending",
+          "uv": [
+            11.277,
+            7.364,
+            11.287,
+            7.376
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.605,
+        8.033,
+        7.219015
+      ],
+      "to": [
+        9.395,
+        8.033,
+        8.780985
+      ],
+      "faces": {
+        "up": {
+          "texture": "#final_boss",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}
