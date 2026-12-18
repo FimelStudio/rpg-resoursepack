@@ -1,5 +1,17 @@
 {
   "providers": [
+    {"type":"bitmap","file":"minecraft:item/diamond_axe.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/golden_spear.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"rpg:item/sage_staff.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"rpg:gui/lightning_sword_bag.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/feather.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/nautilus_shell.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/magma_cream.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/nether_star.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/blaze_powder.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/prismarine_shard.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/pink_petals.png","height":16,"ascent":6,"chars":[""]},
+    {"type":"bitmap","file":"minecraft:item/echo_shard.png","height":16,"ascent":6,"chars":[""]},
     {
       "file": "rpg:gui/bag_items_0.png",
       "height": 16,
