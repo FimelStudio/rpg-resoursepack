@@ -1,201 +1,63 @@
-> 本项目清理记录（2026-12-09）：未使用的独立 `space:default` 字体定义已备份移除。以下保留原字体库说明，其中显式使用 `space:default` 的示例不再直接适用于当前项目。`minecraft:default` 仍引用 `space:font/splitter.png`，该纹理及 `space` 命名空间保留。
+# 剧透过多的 RPG · 资源包
 
-Negative Space Font
-===================
+本资源包由 Fimel Studio 制作与整合，配合 Minecraft Java Edition 冒险地图《剧透过多的 RPG——最终的敌人是勇者的父亲》使用，包含人物模型、纹理、对话界面、剧情语音、背景音乐及家具等资源。
 
-This resource pack for Minecraft Java Edition contains a font with a lot spaces, both positive and negative. It also includes translation keys for easy use and magic digit support for use with data packs.
+## 原作
 
+本地图改编自 KSB GAMES（ＫＳＢゲームス）制作的《ネタバレが激しすぎるＲＰＧ―最後の敵の正体は勇者の父―》。
 
-What are negative spaces?
--------------------------
+- [原作官方网站](https://ksb0.com/ksbgames/netabarerpg/)
+- [原作素材来源及制作人员名单](https://www.freem.ne.jp/win/readme/30422)
 
-Instead of pushing things forwards to the right, they pull things backwards to the left. This allows for all kinds of tricks involving text and fonts - especially since fonts can load textures, both big and small.
+## 语音与音乐
 
-For example, you can make things overlap by making the spacing between them negative. Or you can shift or realign things horizontally, even escaping the normal boundries of a text box.
+### 剧情语音
 
+剧情中的角色语音取自日文原作。感谢原作配音演员厚崎ゆうま、鳴深、天音玲、星川ゆうじ、お茶漬け丸！、沼端ひさの、にじのげん、歌乃おるに、べ〜。
 
-Why can't I get this to work with X?
------------------------------------------------------
+### 背景音乐
 
-Often developers of plugins/mods/tools will skip out on supporting translation text components. They'll also often not even support escape codes. In that case you have no choice but to resort to [raw characters](#character-codes-and-raw-characters-advanced).
+背景音乐取自原作游戏，包括 RPG Maker MV（RPGツクールMV）的内置音乐，以及原作使用的以下第三方曲目。
 
-You can check if the pack itself is working with a simple `tellraw` command:
-```
-/tellraw @a [{"text": "Start", "color": "blue"},{"translate": "space.-11"},{"text": "End", "color": "red"}]
-```
+| 曲目 | 作曲者 | 来源 |
+| --- | --- | --- |
+| aldy | tsm sound | DOVA-SYNDROME |
+| Battle - 砂漠 | lei | DOVA-SYNDROME |
+| 悪魔との戦闘 | 今川彰人オーケストラ | DOVA-SYNDROME |
+| Crystal Battle | yourai | DOVA-SYNDROME |
+| ファンタジー14 やすらぎの丘 | 森田交一 | 魔王魂 |
+| オーケストラ19 End of war | 森田交一 | 魔王魂 |
 
-If you're really stuck, feel free to [ask for help](#bugs-help-and-feedback).
+- [DOVA-SYNDROME](https://dova-s.jp/)
+- [魔王魂](https://maou.audio/)
 
-License and use
----------------
-This pack is availible under Creative Commons Attribution 4.0 International (see LICENSE.txt). This gives you a lot of freedom to spread and adapt it to suit your needs. For example, you could alter parts that don't suit your needs and/or merge it into a pack of your own and share it.
+## 第三方资源与工具
 
-Just remember to include attribution. A link back to the repository is appreciated, but not required.
+### SK Dialogbox DP
 
-Check the Releases section on [Github](https://github.com/AmberWat/NegativeSpaceFont) for downloads, updates and release notes.
+本地图的对话系统及相关资源基于 SK Dialogbox DP，经过项目适配与扩展。
 
+- [bilibili](https://space.bilibili.com/1546917549)
+- [原项目文档](https://ymqlgthbsakuradream.github.io/posts/minecraft/Archive.20250705.html)
 
-Translation keys (Recommended)
-------------------------------
+### NyaaWorks 喵工坊 r2.2
 
-Translation keys are the easiest and most future-proof option for using this pack. When you insert a translation the language file handles the conversion into the special characters needed. This works no matter what language is active.
+地图使用的第三方家具模型、纹理及相关资源来自 NyaaWorks 喵工坊 r2.2，并已整合至本资源包。原项目的数据包由 Acappellia 编写，家具模型由 ABraHam_Sid_ 制作。
 
-### `space.<width>`
-Inserts just the space character, nothing else.
+- [bilibili](https://space.bilibili.com/2907002)
+- [原项目发布帖](https://community.craft.moe/d/5131)
+- [原项目 GitHub 仓库](https://github.com/Acappellia/NyaaWorks)
 
-These are the recommended option.
+### Negative Space Font
 
-**JSON example:**
-```json
-[
-	{"text": "Start", "color": "blue"},
-	{"translate": "space.-11"},
-	{"text": "End (moved back 11 pixels)", "color": "red"}
-]
-```
+负空格字体资源来自 AmberW 的 Negative Space Font（Copyright © 2020 AmberW），采用 CC BY 4.0 许可证。本项目对字体资源进行了整合与精简，保留了所需的翻译键及图层分隔纹理。
 
-### `offset.<width>`
-Inserts the space character, then some content of your choosing, and then the opposite of the first space character. The effect is that the content is offset from its normal position without moving any of the stuff around it.
+- [原项目 GitHub 仓库](https://github.com/AmberWat/NegativeSpaceFont)
 
-These are an advanced option for those who want it.
+## 版权声明
 
-**JSON Example:**
-```json
-[
-	"Unaffected part.",
-	{
-		"translate": "offset.-14",
-		"with": [{"text":"This part offset 14 pixels."}]
-	},
-	"Also an unaffected part."
-]
-```
+本项目原创人物模型及其纹理的版权归 **Fimel Studio** 所有，保留所有权利。 [工作室官网](https://studiofimel.com/)
 
-### `newlayer`
-Inserts a special character that "splits up" the rendering of the current text. The effect is that everything after the split ends up on a new layer on top of everything that came before.
+原作及第三方语音、音乐、家具、字体等素材的相关权利归各自权利人所有。相关许可证适用于其对应素材，使用及再分发须遵循对应的授权条款。
 
-These are not mandatory but can help with rendering issues where content ends up behind something else. *They carry a slight performance penalty that can affect client FPS when used in large amounts.*
-
-**JSON Example:**
-```json
-[
-	{"text": "Start", "color": "blue"},
-	{"translate": "space.-51"},
-	{"translate": "newlayer"},
-	{"text": "End (moved back 51 pixels and placed on a new layer)", "color": "red"}
-]
-```
-Try removing the `{"translate": "newlayer"},` and comparing.
-
-### What values can be used for `<width>`?
-+ **Integers** from `-8192` to `8192` (`space.691` for example)
-
-+ **Max** both `-max` and `max` as aliases for the largest widths the pack includes (currently `-8192` and `8192`)
-
-+ **Fractions** in the form `<numerator>/<denominator>` with a value between -1 and 1, with a denominator of `2`, `3`, `4`, `5`, `6`, `8`, `10`, `12`, `15`, `16`, `20`, `24`, `25`, `30`, `32`, `40`, `48`, `50`, `60`, `64`, `75`, `80`, `96` or `100` (`space.39/60` for example)
-
-+ **Infinities** both positive `infinity` and negative `-infinity` (`space.infinity` for example)
-
-
-Magic digits (For data packs)
------------------------------
-
-Magic digits are primarily for data pack creators. Because strings can be hard to manipulate or look up, these allow using much simpler scoreboard math to calculate some digits to display. The digits are then reskinned into space characters by changing the font.
-
-Because they replace ordinary digits they require adding `"font":"space:default"` to set the font. Only Minecraft 1.16+ includes this multi-font support.
-
-| Char | Width |
-|:----:|------:|
-| `9`  |     1 |
-| `8`  |     3 |
-| `7`  |     8 |
-| `6`  |    21 |
-| `5`  |    55 |
-| `4`  |   144 |
-| `3`  |   377 |
-| `2`  |   987 |
-| `1`  |  2584 |
-| `-`  | -6765 |
-
-**JSON Example:**
-```json
-[
-	{"text": "Start", "color": "blue"},
-	{"font": "space:default", "score": {"name": "spacer", "objective": "spacefont"}}
-	{"text": "End (moved by a dynamic amount)", "color": "red"}
-]
-```
-
-### Helper data pack
-By loading this pack as a data pack rather than resource pack you can access sample functions for turning a width between -6764 and 6764 into a set of magic digits, ready for display. Big thanks to vdvman1 for helping with these.
-
-See the function `spacefont:magic_digits` for more details.
-
-### Why these widths?
-
-The widths come from taking every other Fibonacci number because of their property of adding up to the next term. It doesn't result in the absolute best range, but other solutions seem to only add a few percent while being harder to calculate.
-
-
-Character codes and raw characters (advanced)
----------------------------------------------
-
-Characters can be inserted directly, either as escape codes or in raw form. These are best used by plugins and third party tools since they are easy to calculate but difficult to write by hand. Minecraft will convert escape codes of the form `\uXXXX` or `\uXXXX\uXXXX` into the actual character when displayed.
-
-Please note that codes above `\uFFFF` must be represented as [surrogate pairs](https://en.wikipedia.org/wiki/UTF-16#Code_points_from_U+010000_to_U+10FFFF) (consisting of two characters in the range `\uD800`-`\uDBFF` and `\uDC00`-`\uDFFF` right after each other).
-
-[Unicode code converter](https://r12a.github.io/app-conversion/) is a simple web tool that can help convert between different formats (for Minecraft, look for JS/Java/C and uncheck ES6).
-
-The language file of the pack can sometimes be a helpful reference as it contains the characters used for all the translation keys.
-
-### Integer width spaces
-Simple integer widths from `-8192` to `8192`
-
-**Example Formula:**
-`0xD0000 + width` converted to a character (`-8192 <= width <= 8192`)
-
-| Char  |    Code     | For Minecraft  |                       Width |
-|:-----:|:-----------:|:--------------:|----------------------------:|
-|  `󎀀`  | `\u{CE000}` | `\uDAF8\uDC00` |                       -8192 |
-| *...* |    *...*    |     *...*      | *<small>steps of 1</small>* |
-|  `󏿿`  | `\u{CFFFF}` | `\uDAFF\uDFFF` |                          -1 |
-|  `󐀀`  | `\u{D0000}` | `\uDB00\uDC00` |                           0 |
-|  `󐀁`  | `\u{D0001}` | `\uDB00\uDC01` |                           1 |
-| *...* |    *...*    |     *...*      | *<small>steps of 1</small>* |
-|  `󒀀`  | `\u{D2000}` | `\uDB08\uDC00` |                        8192 |
-
-### Fraction width spaces
-Widths that can be expressed as `n/4800`, with `n` being an integer between `-4800` and `4800`.
-
-**Example Formula:**
-`0xD0000 + round(width * 4800)` converted to a character (`-1 <= width <= 1`)
-
-| Char  |    Code     | For Minecraft  |                            Width |
-|:-----:|:-----------:|:--------------:|---------------------------------:|
-|  `񎵀`  | `\u{4ED40}` | `\uD8FB\uDD40` |                  (-1) -4800/4800 |
-| *...* |    *...*    |     *...*      | *<small>steps of 1/4800</small>* |
-|  `񏿿`  | `\u{4FFFF}` | `\uD8FF\uDFFF` |                          -1/4800 |
-|  `񐀀`  | `\u{50000}` | `\uD900\uDC00` |                       (0) 0/4800 |
-|  `񐀁`  | `\u{50001}` | `\uD900\uDC01` |                           1/4800 |
-| *...* |    *...*    |     *...*      | *<small>steps of 1/4800</small>* |
-|  `񑋀`  | `\u{512C0}` | `\uD904\uDEC0` |                   (1)  4800/4800 |
-
-### Infinite width spaces
-
-| Char |    Code     | For Minecraft  |     Width |
-|:----:|:-----------:|:--------------:|----------:|
-| `󀀁`  | `\u{C0001}` | `\uDAC0\uDC01` | -infinity |
-| `󟿿`  | `\u{DFFFF}` | `\uDB3F\uDFFF` |  infinity |
-
-### New layer
-
-Works the same as the [newlayer](#newlayer) translation key.
-
-| Char |    Code     | For Minecraft  |
-|:----:|:-----------:|:--------------:|
-| `󀀀`  | `\u{C0000}` | `\uDAC0\uDC00` |
-
-
-Bugs, help and feedback
------------------------
-
-If you discover a bug, have a request or need help, please submit an issue on [GitHub](https://github.com/AmberWat/NegativeSpaceFont) or visit on [Discord](https://discord.gg/ezKsfeQAYH).
+感谢原作制作组、配音演员、音乐创作者及各第三方项目作者的创作与贡献。
